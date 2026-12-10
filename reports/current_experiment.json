@@ -1,0 +1,22 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "provider": "Google AI Studio",
+  "base_url": "https://generativelanguage.googleapis.com",
+  "top_k": 12,
+  "max_chars": 60000,
+  "transport": "google-genai Interactions API, store=False, stream=False",
+  "request_parameters": {
+    "generation_config": {
+      "temperature": 0,
+      "max_output_tokens": 8192
+    },
+    "response_format": {
+      "type": "text",
+      "mime_type": "application/json"
+    },
+    "store": false,
+    "stream": false
+  },
+  "change_reason": "Explicit user request for Google AI Studio/Gemini 3.5 Flash-Lite; restore original 60000-character evidence budget; previous provider results archived.",
+  "documentation": "https://aistudio.google.com/docs/interactions-overview"
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "review",
+  "type": "object",
+  "properties": {
+    "instance_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "author_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reviewer_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "agreed": {
+      "type": "boolean"
+    },
+    "source_checked": {
+      "const": true
+    },
+    "note": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "instance_id",
+    "author_id",
+    "reviewer_id",
+    "agreed",
+    "source_checked",
+    "note"
+  ],
+  "additionalProperties": true
+}

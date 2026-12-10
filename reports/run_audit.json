@@ -1,0 +1,239 @@
+{
+  "team": [
+    {
+      "participant_id": "student_01",
+      "paper_id": "P08",
+      "components": [
+        "src/paper_loader.py",
+        "src/retrieval.py"
+      ],
+      "review_paper_id": "P24",
+      "full_name": "Коваленко Алексей",
+      "claims": 6,
+      "original_manual_authors": [
+        "student_01"
+      ]
+    },
+    {
+      "participant_id": "student_02",
+      "paper_id": "P24",
+      "components": [
+        "src/verification.py"
+      ],
+      "review_paper_id": "P12",
+      "full_name": "Бердникова Валерия",
+      "claims": 6,
+      "original_manual_authors": [
+        "student_02"
+      ]
+    },
+    {
+      "participant_id": "student_03",
+      "paper_id": "P12",
+      "components": [
+        "src/agent.py",
+        "src/validation.py"
+      ],
+      "review_paper_id": "P08",
+      "full_name": "Шубина Мария",
+      "claims": 6,
+      "original_manual_authors": [
+        "student_03"
+      ]
+    }
+  ],
+  "checked_at_utc": "2026-12-10T21:52:21.247895+00:00",
+  "submission": {
+    "ok": true,
+    "counts": {
+      "inputs": 18,
+      "team_members": 3,
+      "data/submission/llm_raw.jsonl": 18,
+      "data/submission/agent_raw.jsonl": 18,
+      "data/submission/manual.jsonl": 18,
+      "data/submission/llm_corrected.jsonl": 18,
+      "data/submission/agent_corrected.jsonl": 18,
+      "data/submission/reviews.jsonl": 18,
+      "data/submission/final_annotations.jsonl": 18,
+      "data/robustness/predictions.jsonl": 16,
+      "data/robustness/original_predictions.jsonl": 8,
+      "data/submission/inputs.jsonl": 18,
+      "data/submission/paper_sources.jsonl": 3,
+      "data/robustness/inputs.jsonl": 16,
+      "data/robustness/manifest.jsonl": 16
+    },
+    "errors": []
+  },
+  "papers": {
+    "P08": {
+      "pages": 38,
+      "blocks": 1384,
+      "claims": 6,
+      "pdf_hash_matches": true,
+      "normalized_tables": {
+        "Table 2": 17,
+        "Table 1": 21,
+        "Table 3": 17,
+        "Table 4": 4,
+        "Table 5": 4,
+        "Table 6": 4,
+        "Table 7": 4
+      },
+      "missing_pdf_text_blocks": 0,
+      "pdf_text_blocks": 1168
+    },
+    "P12": {
+      "pages": 12,
+      "blocks": 232,
+      "claims": 6,
+      "pdf_hash_matches": true,
+      "normalized_tables": {
+        "Table 1": 7,
+        "Table 2": 3,
+        "Table 3": 7,
+        "Table 4": 4,
+        "Table 5": 3,
+        "Table 6": 5,
+        "Table 7": 8
+      },
+      "missing_pdf_text_blocks": 0,
+      "pdf_text_blocks": 192
+    },
+    "P24": {
+      "pages": 23,
+      "blocks": 1023,
+      "claims": 6,
+      "pdf_hash_matches": true,
+      "normalized_tables": {
+        "Table 1": 5,
+        "Table 2": 12,
+        "Table 3": 12,
+        "Table 4": 5,
+        "Table 5": 5,
+        "Table 6": 5,
+        "Table 7": 12,
+        "Table 8": 7,
+        "Table 9": 4,
+        "Table 10": 5,
+        "Table 11": 26
+      },
+      "missing_pdf_text_blocks": 0,
+      "pdf_text_blocks": 777
+    }
+  },
+  "runs": {
+    "llm_raw": {
+      "answers": 18,
+      "successful_logs": 18,
+      "recorded_attempts": 20,
+      "usage": {
+        "prompt_tokens": 63652,
+        "completion_tokens": 3814,
+        "total_tokens": 67466
+      },
+      "hashes_and_shown_evidence_verified": true,
+      "source_version": "outputs/experiment_code"
+    },
+    "agent_raw": {
+      "answers": 18,
+      "successful_logs": 18,
+      "recorded_attempts": 65,
+      "usage": {
+        "prompt_tokens": 269994,
+        "completion_tokens": 8920,
+        "total_tokens": 278914
+      },
+      "hashes_and_shown_evidence_verified": true,
+      "source_version": "outputs/experiment_code"
+    },
+    "original_predictions": {
+      "answers": 8,
+      "successful_logs": 8,
+      "recorded_attempts": 36,
+      "usage": {
+        "prompt_tokens": 153249,
+        "completion_tokens": 4221,
+        "total_tokens": 157470
+      },
+      "hashes_and_shown_evidence_verified": true,
+      "source_version": "outputs/experiment_code"
+    },
+    "predictions": {
+      "answers": 16,
+      "successful_logs": 16,
+      "recorded_attempts": 49,
+      "usage": {
+        "prompt_tokens": 224113,
+        "completion_tokens": 6532,
+        "total_tokens": 230645
+      },
+      "hashes_and_shown_evidence_verified": true,
+      "source_version": "outputs/experiment_code"
+    }
+  },
+  "all_runs_same_model_and_code": true,
+  "robustness_originals_match_submission": true,
+  "template": {
+    "path": "../project-repo-main-reference",
+    "expected_files": [
+      ".gitignore",
+      "README.md",
+      "data/examples/SYNTH_P01.json",
+      "data/examples/SYNTH_P01_reordered.json",
+      "data/examples/agent_corrected.jsonl",
+      "data/examples/agent_raw.jsonl",
+      "data/examples/final_annotations.jsonl",
+      "data/examples/inputs.jsonl",
+      "data/examples/llm_corrected.jsonl",
+      "data/examples/llm_raw.jsonl",
+      "data/examples/manual.jsonl",
+      "data/examples/paper_sources.jsonl",
+      "data/examples/reviews.jsonl",
+      "data/examples/robustness_inputs.example.jsonl",
+      "data/examples/robustness_manifest.example.jsonl",
+      "data/examples/robustness_manifest_complete.example.jsonl",
+      "data/examples/robustness_predictions.example.jsonl",
+      "data/robustness/inputs.jsonl",
+      "data/robustness/manifest.jsonl",
+      "data/robustness/predictions.jsonl",
+      "data/submission/agent_corrected.jsonl",
+      "data/submission/agent_raw.jsonl",
+      "data/submission/final_annotations.jsonl",
+      "data/submission/inputs.jsonl",
+      "data/submission/llm_corrected.jsonl",
+      "data/submission/llm_raw.jsonl",
+      "data/submission/manual.jsonl",
+      "data/submission/paper_sources.jsonl",
+      "data/submission/reviews.jsonl",
+      "reports/contributions.md",
+      "reports/report.md",
+      "requirements.txt",
+      "run.py",
+      "schemas/claim_input.schema.json",
+      "schemas/paper.schema.json",
+      "schemas/prediction.schema.json",
+      "schemas/review.schema.json",
+      "schemas/student_annotation.schema.json",
+      "scripts/check_submission.py",
+      "scripts/score.py",
+      "scripts/validate.py",
+      "src/agent.py",
+      "src/baseline.py",
+      "src/paper_loader.py",
+      "src/retrieval.py",
+      "src/validation.py"
+    ],
+    "missing_files": [],
+    "empty_python_files": [
+      "run.py",
+      "scripts/check_submission.py",
+      "scripts/score.py",
+      "scripts/validate.py",
+      "src/agent.py",
+      "src/baseline.py",
+      "src/paper_loader.py",
+      "src/retrieval.py",
+      "src/validation.py"
+    ]
+  }
+}

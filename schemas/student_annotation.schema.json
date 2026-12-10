@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "student_annotation",
+  "type": "object",
+  "properties": {
+    "instance_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "method": {
+      "enum": [
+        "manual",
+        "llm_corrected",
+        "agent_corrected",
+        "final"
+      ]
+    },
+    "verdict": {
+      "enum": [
+        "warranted",
+        "overclaimed",
+        "contradicted",
+        "insufficient"
+      ]
+    },
+    "supporting_eids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "annotator_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reviewer_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "changes_from_raw": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "review_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "human_minutes": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "instance_id",
+    "method",
+    "verdict",
+    "supporting_eids",
+    "rationale",
+    "annotator_id",
+    "reviewer_id",
+    "changes_from_raw",
+    "review_status",
+    "human_minutes"
+  ],
+  "additionalProperties": true,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "verdict": {
+            "not": {
+              "const": "insufficient"
+            }
+          }
+        },
+        "required": [
+          "verdict"
+        ]
+      },
+      "then": {
+        "properties": {
+          "supporting_eids": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "method": {
+            "const": "manual"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "changes_from_raw": {
+            "maxItems": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "method": {
+            "const": "final"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reviewer_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "review_status": {
+            "enum": [
+              "agreed",
+              "resolved"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

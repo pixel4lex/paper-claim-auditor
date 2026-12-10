@@ -1,0 +1,349 @@
+{
+  "created_at_utc": "2026-12-10T21:16:08.090720+00:00",
+  "purpose": "Post-experiment refactor and project.md compliance audit. Saved results belong to the preserved experimental code, not to this refactor.",
+  "experimental_code": "outputs/experiment_code",
+  "current_code": {
+    "cli.py": "fcd1ae3f86e6f9933e062393966812d2f30d1238c58d4b901f20f87900230f22",
+    "run.py": "8394b51a56f73a0bd7ad20bf1d6ff469e7cc5b76a91f10a1c6fc88289c8c1384",
+    "scripts/annotate_human.py": "4bf2a035f507c29505f7010c1ec1c94049d853ac9de8d79f012e67519b9d142e",
+    "scripts/audit_project.py": "3cb4e753b67aa21d843d91c10e5d94688acb3be7a404edc0660629d1bc42aa6e",
+    "scripts/build_report.py": "9b0a4e99a109cb2535c7d753cfed634e07394d0354b416aed6ca847a925cc41c",
+    "scripts/check_frozen.py": "94ed23ebfff3cf4845e188d85f62a4457eb2e0112bfa075179f9b491264c6163",
+    "scripts/check_source_reviews.py": "53484f352188209e52c0245341468bd0222d2c3162757887ae00a6aa5f882fdc",
+    "scripts/check_submission.py": "b175bedb68b613cfe9ee579ed856bb0861bbafd94cb6df51308132110e92233c",
+    "scripts/enrich_p08.py": "24496dbbd1da4843777e899eb6e746bddb4430b58c928a6aa35a90f45193c640",
+    "scripts/enrich_p24.py": "03e1ec8416e266c8f37decbd9df347c1cbdd1707da3bd269c8a8b667e06ff692",
+    "scripts/metrics_extra.py": "859683b8fe9749b75e07e24b1a4dd5977efa3d7e01cb8db0caf52e04aa616237",
+    "scripts/prepare_p12.py": "74c5040e1adf21dfbbd9380dca874eefb6fddc1b4e8ceb5f2cbaf1351ac5f4ba",
+    "scripts/prepare_papers.py": "5c2163021b8eedcf373010fea33e0e3d0ffb0a98f33ce8fc6e8b3ae5e29f7c2b",
+    "scripts/provenance.py": "1774c0da29f18b6e76c80c7aca4e70f078ce0d5d540b8fdf2bbd38b5a45545f7",
+    "scripts/reproduce_experiment.py": "09c52343bde5bf88e815e01e6b9a652efa6542317b1393ddc5ee4af210da4371",
+    "scripts/run_experiments.py": "58cdfcf99c6233d4c96a7361049e2c1f9aad099271d4077d2cb0e1d608e14a12",
+    "scripts/runtime_config.py": "28437de2b07616b809f308fcb5fe91394de97c36b1ddc18b240cfcbbff861267",
+    "scripts/score.py": "283aa1da32382b9150746b501af48e75aa935f803968d69d11b16f551bbbec48",
+    "scripts/team_config.py": "12ef79471482485a079d5b028df13cbfc4ccaa7bfa7106883483a8a33cf513db",
+    "scripts/validate.py": "95c2e0e315018eadcf2b8aebcf494e0bbb6c23d24472fb53030749310080e402",
+    "src/agent.py": "a26ee837eae0d987d2cf0fba3667d4cfaf293b5b710633eb4d8f48d084b247ed",
+    "src/baseline.py": "217ccf5832956566f23728653cdb930b61418fc0c5f037a01a3517c7b220ad2e",
+    "src/credentials.py": "7e13c6796b6cbe08b12311fd0ca46341d89f6a8aee02337e78db2483903a2069",
+    "src/llm.py": "05e7f15e4c1a5f01adac8c7d9713b38e29450d85cf06668350603efb08a1c1ac",
+    "src/paper_loader.py": "52ba594e6c1fa40950f703d8b986f0ab6f1609b169a02451646e6032a4f1662e",
+    "src/prompts.py": "d1b28b2c102c07c317a473d42a0aa5fc78063e10c7aa08f5764dd6a2d479d331",
+    "src/retrieval.py": "4b927f39c704dbc875b5223d752cc842057d67ee192480fda1339edaec373dd8",
+    "src/validation.py": "76b9ab9c1d0d18e6b3e4b5298a3e116d0666929a3c238a37acf0d20dc8adef69",
+    "src/verification.py": "d17bbf5166acf8508ca9baf80d8fd01a018fc7bdeeeb3f0ee6894b36e9a1bb3e",
+    "tests/test_agent.py": "b94f8fc2757b6de72bf909f69b3e94b56112bbdb929ccb3f5ac60de09eeb6a8b",
+    "tests/test_delivery.py": "bf6efc1a5d5462f7a3f6bdeb597a05049cc20f1c1dcd865ff1a8834f668ef989",
+    "tests/test_google.py": "ca570c3861cb643e0c8e0a7699443737fbeb24353b4eecd42d2e14b2fef51678",
+    "tests/test_integrity.py": "bc4697818ab2e991b7f52455baecbb2028fd205b37b5a5fcb71742f12418eca1",
+    "tests/test_participant1.py": "ea9aca46e7001f19632cd4247d8830ea100664ed389a3645c9d946e2b1f18c83",
+    "tests/test_participant2.py": "f622d3aed3209210f80524b9132dd1805e6e37f6b4fc4ca11968e1facb993c16",
+    "tests/test_preparation.py": "8e81240f404ce2299930675385ee97dd462d5d5eabc546fcd5a2f2bc2b8d45df",
+    "tests/test_resume.py": "a5e8313a4d62af3de79daac1338f0b9f60044668b1f2777a42b2875661897efa",
+    "tests/test_retrieval.py": "26803266aa2559fc65429286987db1201a1f77d67cf8b94ee5abfa60c3554552",
+    "tests/test_score.py": "cb6ebbecbe69325e28c957d19ecdf056e3c2974886ad1f700974bdbe95b676ca",
+    "tests/test_team.py": "739a6d819f96b9e25ea8845854b4ddd9b8e4b01ca3454e157dcc03aca817c8db"
+  },
+  "preserved_artifacts_at_review": {
+    "data/papers/P08.json": "d0bca5041c92310423eeccb6bbcf6f6d9913de96ca98a5f149b38c2d4b984a34",
+    "data/papers/P12.json": "17f8a254399ab9519a5c80aefc338ce7e4442806d8a4c381268125b6d51e86a8",
+    "data/papers/P24.json": "2705c8c4a91409c0ee75005dc478fbf9d617bfa66a90a025605b78795bf5b990",
+    "data/robustness/inputs.jsonl": "1aae7b3075f59f6405efaeca1de7c7fa4953029b3c568b3302330ab6fbc538cf",
+    "data/robustness/manifest.jsonl": "3ffbddc57d881da8ec26aac04f2e607ef8e5b6b4b9fbcf2dd60ebbd83fa988f4",
+    "data/robustness/original_predictions.jsonl": "6ef08dff5eeb715cb21b9878c886f0d4234abc909961b2cf48e501b516f72311",
+    "data/robustness/original_predictions.run.json": "21a7973e63e80ed4153aa01d82e0beaf467cbfee47ade726b0cb31e72ede3f3a",
+    "data/robustness/originals.jsonl": "795deae6d8b94441f3f77b63ff829ca54607f2da34a1f343318644070695b934",
+    "data/robustness/papers/P08_format.json": "c46440c9fc56c2c83f59a2db507e37e3b50af088d26fbbea6ba4a21c0f412281",
+    "data/robustness/papers/P24_format.json": "934c071c196c0acf2a93d7115b01ba7c0244de977e921e348e898695984abe32",
+    "data/robustness/predictions.jsonl": "a8e1f603d3cd8d332d00d500d094332219fcb5f0466773bb505bc104d62a9212",
+    "data/robustness/predictions.run.json": "d618e7aaeac6f1f6c31751133de11e8b346719be36a4f081e48cec9d796dbeb7",
+    "data/submission/P12_06_recheck.jsonl": "2edf306fb997c2850b22ac2573174548760f341697439a28aceb7cd5f06d2cc1",
+    "data/submission/agent_raw.jsonl": "9a39c7675c5186b5006006a032db897b835d3944673d4b48976972fc84b91afd",
+    "data/submission/agent_raw.run.json": "79fbf60bd0dbc8b5e3897c402dd02bbdc77644f4d9ed2e97b0a5a8f7687c6a30",
+    "data/submission/final_annotations.jsonl": "1df5c415db2d6d7aca93aa661cb59e92a7283d54bc45b73632d57676743f30a5",
+    "data/submission/inputs.jsonl": "82ad5583de02ff2a3487d26ebbd1d815ab1ade45556cac70c0a163734d06e6a5",
+    "data/submission/llm_raw.jsonl": "75797fe69b991fbd32b6143ecd54c5c19c783fe87d2f3ccfb9505a074397ca29",
+    "data/submission/llm_raw.run.json": "60f970826180c815cd40aa98fd7222155efb05c843f5fb9bd87e5f0abeb88067",
+    "data/submission/manual.jsonl": "8cf830ed92c564b72cb06b15371602f90f957fa85b602171a884466b9e10e23a",
+    "data/submission/paper_sources.jsonl": "a784b65c3a6f192a9a6f1b459ff023fadc1cf846023cecda8f30ba3aefc05151",
+    "data/submission/reviews.jsonl": "de7c44e3e2dd61d879d156b9d5254af851d808d0e55a329abb693f1cb9af303b",
+    "logs/agent_raw/0001.json": "86b70aac214f76e96143e2c8ebcfbfd409922eca8339031eb01ded5908b95719",
+    "logs/agent_raw/0002.json": "512d2eb895af3103cd4298cd2b48ce418f8a4a30209eb772e7e890dd49721491",
+    "logs/agent_raw/0003.json": "67deb4dd2bb21050284f8490554803368d8d8e2576980bcf399de051fbad1ab2",
+    "logs/agent_raw/0004.json": "86455b51cb588309c5e7f238b2ae248745323314110d991391fe682097006dbe",
+    "logs/agent_raw/0005.json": "74af6d318e9bcbeb6fe16446bf2ebeb15da40ff6f694c3f84005940720008b1e",
+    "logs/agent_raw/0006.json": "b93785b7b5e908cd480f9db3ed6edf0e6b04fcd83a224f2d05e96bbe544087b1",
+    "logs/agent_raw/0007.json": "7a480cdcb6664f87522aefc584e32560eb9755b91b56bb795a5b2cd237535ca6",
+    "logs/agent_raw/0008.json": "7b415f535830f1b1f0bbd414bcbadd42a8187485a00bff68a394713c1da8312c",
+    "logs/agent_raw/0008_attempt02.json": "cf24a804f77adde95270b264d66883f1c21c612d376da750a949427ab72535ba",
+    "logs/agent_raw/0009.json": "0cfaa4d431edb5655864c017f0ba30db44797c457d10e99f25d9a17c25db2cfe",
+    "logs/agent_raw/0010.json": "5b445f76b3708757a919bc60513e163d89910769f313834ceb8537078e8b9b4b",
+    "logs/agent_raw/0011.json": "31ff25767603c5647fd67df5be97e28b34c1d306852331657efbab33fd7d1504",
+    "logs/agent_raw/0012.json": "92954039b411405b988409b1e69845161b2d4f7dd9a89632f3b4877bb1b375e7",
+    "logs/agent_raw/0013.json": "287723778159a8b7b28f273a5fdb491a978edacf93e7f74ed084508ad357bc60",
+    "logs/agent_raw/0014.json": "5c432ad9cde53ca958baa7215bea3e287d1d99ef1c08d452bc3828e22ce315c9",
+    "logs/agent_raw/0014_attempt02.json": "c1a8dbf7069eac545399e1d46f9c56968830434e6b6a0bb3ec1e85c6d2d4c20c",
+    "logs/agent_raw/0015.json": "d7b12ef595192cd3dacd626c8b3df6a58ba952e3ca246230f6f11005848c3f83",
+    "logs/agent_raw/0016.json": "cd7b0f9422a981678b3a4253ea0bf4df20d80a939777d2ceea718d7108a4f5c2",
+    "logs/agent_raw/0017.json": "da32ab3e27e4c195c00bd78d65d20a8b73c3e1b320a2ce39cde57fa231d1c6ca",
+    "logs/agent_raw/0018.json": "63a2a7bc0227e92db3e003a3bebbe540f03326b83f19c4fc31c1753e97299c08",
+    "logs/llm_raw/0001.json": "dcd6a42bdac86201c0af586f11d06ed3920af7d501cf475b77def6ecece3ed8f",
+    "logs/llm_raw/0002.json": "271deb5c0f8adc6cf8f70dd47cf334a4ced100af3a9b26f7c1f5fd0296d10558",
+    "logs/llm_raw/0003.json": "5ce6f206da9c8df1b490581d134d5fd46c11ea5be9a22da76770373e8a01af76",
+    "logs/llm_raw/0004.json": "0309aef8c14964c7d3f128f843dcdb8432b2265f058c51ba228b2cec4eebd3e0",
+    "logs/llm_raw/0005.json": "148920d8460a7f8224e1a4106c77e20593e5ea3eba82d135062df1da0f13f609",
+    "logs/llm_raw/0006.json": "1112bf82fc531d67dd15ea7323f3a8057150624f77f5e7f309d3fbd91683df02",
+    "logs/llm_raw/0007.json": "580c3001f74fe5e4eb1c23f67993a4c5f0c3b80a35210ae0eb833ac131112e6d",
+    "logs/llm_raw/0008.json": "887e419897d0c951cc9688cb34308741e7c35fbd084e9f085ea7e2392de17127",
+    "logs/llm_raw/0009.json": "aff7a99f98000720bc18bcee01ea66798ad1842e0130a86f70942d871652d216",
+    "logs/llm_raw/0010.json": "c4bfe3e13134a14a3ca81f95b1927c5dd2a3e2975282041e4b185ba46c7d2b1b",
+    "logs/llm_raw/0011.json": "66c0d0e85f5b46b25840eb91fc6108aaa9861a5ee83128bfc763d25eec6b33a8",
+    "logs/llm_raw/0012.json": "6d50263250515fe9f457f23a14040d1462a2ec51f4fe122680335247612fe258",
+    "logs/llm_raw/0012_attempt02.json": "8323125babed46ffd3b1a5f431744a48209f53b19f94f5f667e0f8b39e7720de",
+    "logs/llm_raw/0013.json": "e552d9916797a1f8f20a2846b677344d9f7586652aafff1310af75c37d7482d8",
+    "logs/llm_raw/0014.json": "c2635a72027a9bfaec97202c368b6ed817b4a34cd57e782bc66e0a16905fcabd",
+    "logs/llm_raw/0015.json": "62eb318e8346f244c938dec01ada402ba9b36a5a039c13aee9de0b5502c21a68",
+    "logs/llm_raw/0016.json": "5e79b846d1391d570ac8f544be788ed09d1af04f6505960b396d83dcd13e209e",
+    "logs/llm_raw/0017.json": "5ead0bed35380b5e1a9a04f1f7e9cd26da30e3941da280af74e8568cfdc22b5c",
+    "logs/llm_raw/0018.json": "4fc9d7576acac3e05000412dec9885eb1917b265a42d82de28be5c1b0866d4f9",
+    "logs/original_predictions/0001.json": "0ec3859355709eca6155614ae30618e7ef1c00741dd267155b8dfcf7df351baa",
+    "logs/original_predictions/0001_attempt02.json": "e529dbf23337311761a2c5b65f6e2ee3acf1082213351fce23f242f5715f9a64",
+    "logs/original_predictions/0002.json": "12e76154367a2e9bc1659df669a7303a9649e1fc5ef6485d641550188cc5a194",
+    "logs/original_predictions/0002_attempt02.json": "01a704d7d819fdbe828c458c9da4220effbdf0452657cbb237c167fcf0a4194f",
+    "logs/original_predictions/0003.json": "d9ea34ced92262779402c38a235002f5644da49a21bb57a924db2d00f39c1490",
+    "logs/original_predictions/0004.json": "41b6c303bc7ea85b99c06ecae8e7ce3b55ca43374daf5d9ed219c706842d7c5b",
+    "logs/original_predictions/0005.json": "f7d1e19917e0ff33b4089c9a90d4ec41aebf6841a253ba2a727eb7ab69a06bff",
+    "logs/original_predictions/0006.json": "7b8e6b2844cad00dcddc9e45283751fdc9baec06311511ba96074c215618a736",
+    "logs/original_predictions/0007.json": "3c5c3519079a155b517f678a0b7a764dc2079e60b16ea6992061639ecccb3df3",
+    "logs/original_predictions/0008.json": "2d3d8fdaa7d0ccb9d7ef8aadd30aa73f9846ba38d90816c19d9b0119a6381d3e",
+    "logs/predictions/0001.json": "f695037a2401b49736d74f71a065f330d8d96aaf2fae7172d32d52ebfc893dbe",
+    "logs/predictions/0002.json": "347dc8a66738945e7370bfaf066d06dc86dc2cb2fd240d78348040e15b74edce",
+    "logs/predictions/0003.json": "fac727e92b89cba4dbed3c4321cb2b9240e524d0178aa467efbc9934a76b7c2f",
+    "logs/predictions/0004.json": "c52647a0d241d6712940f342d2e89d10825db9868b195099c37ca1a53bacb226",
+    "logs/predictions/0005.json": "0dfa6616c4b841f53470877115490476c8561b9cd236473d799f58b8b0d06d87",
+    "logs/predictions/0006.json": "05953ac8828d79b3d2d6d5b85188d72602ba79cc866c1469c5a3b226447377b2",
+    "logs/predictions/0007.json": "a6a297c4193f91c4b7b7bf4b5ca8fd5e00dff032e54552c6bfb01ea13dfddefe",
+    "logs/predictions/0008.json": "0bdeb8aafb8d50ca2a308e4d2367df8f371384211df07a56117fad60c148a0a9",
+    "logs/predictions/0009.json": "d0c5ca572fb9704ae090c051607c91879269bd22f02cd08e80adadadf2dd7140",
+    "logs/predictions/0010.json": "30924ea66ba0cbe0956101ccab0bf709e910e88b5aca27eab45a9afe1d5eabb7",
+    "logs/predictions/0011.json": "e29d5f19780dd1f075c9c97b17e4ed8fa781551bc4a366de14de3ba4bea61b22",
+    "logs/predictions/0012.json": "96c7617a09678b515b7d6ab638379e6e7bad6076fca61868707a4bc6216895a9",
+    "logs/predictions/0013.json": "1a8e1e090dd468943bac6ab6b4f85b40416c3f3751f02ad59efabd9b73a94d48",
+    "logs/predictions/0014.json": "e7b17f0f423bc159ee97951d3c1d4e4e828450b7811abdb060ed7a0ea3fcf1de",
+    "logs/predictions/0015.json": "67f3dcfb19a20f1d054abce437f2a4b87abd2c7ad8c5d8c0f91e75fbe2e0a0e5",
+    "logs/predictions/0016.json": "43e7e2f18171a4156d62f130791d6a78e6309ab4fec557cf9e6a4038e3f3ed1f",
+    "data/submission/llm_corrected.jsonl": "13eef31334f55e1aa1eb62ee375749050534b0d6aa40719f7f479d32193dc7a9",
+    "data/submission/agent_corrected.jsonl": "9382411d6325fa8f398ff84ca006eacffea2f5060609a7760ae10f47b617b108"
+  },
+  "removed_artifacts": [
+    "data/historical",
+    "reports/cleanup.json",
+    "reports/runtime_status.json",
+    "scripts/run_final.sh",
+    "scripts/run_robustness.sh",
+    "data/examples/paper.json",
+    "tests/test_groq.py",
+    "tests/test_api_limits.py",
+    "tests/test_json_recovery.py",
+    "RUN_NEXT.md"
+  ],
+  "moved_artifacts": {
+    "project-repo-main/": "../project-repo-main-reference/",
+    "data/historical/P12_06_recheck.jsonl": "data/submission/P12_06_recheck.jsonl",
+    "reports/frozen_program_before_P12.json": "outputs/experiment_code/provenance/frozen_program_before_P12.json",
+    "reports/runtime_client_patch.json": "outputs/experiment_code/provenance/runtime_client_patch.json",
+    "data/review_drafts/": "data/source_reviews/"
+  },
+  "changes": [
+    "Google GenAI is the only active provider and dependency; original experiment code retained byte-for-byte.",
+    "Shared prompts and literal credential reader extracted; formatting and unused-import cleanup across all working Python modules.",
+    "Assignment run.py commands use the Google experiment profile by default; completed CLI runs need no API call.",
+    "Template examples restored; optional claim fields and template score CLI supported.",
+    "Validation strengthened for prediction fields/tags, schema completeness, participant linkage and original experiment provenance.",
+    "PDF preparation is reproducible and writes separate copies; duplicate historical extractions removed.",
+    "Read-only project audit and isolated experimental-version reproduction commands added.",
+    "README, completion checklist, contributions and research report updated; human work not fabricated."
+  ],
+  "validation": {
+    "tests_passed": 60,
+    "tests_skipped": 0,
+    "pdf_text_coverage_checked": true,
+    "pdf_rebuild_matches_except_P12_extractor_version": true,
+    "ruff_check": "passed",
+    "ruff_format": "passed",
+    "live_generation_during_refactor": false,
+    "submission_ready": true,
+    "remaining_missing_files": [],
+    "assistant_source_checks": 36,
+    "team_confirmed_reviews": 36,
+    "strict_schema_check": "passed",
+    "strict_submission_check": "passed"
+  },
+  "checked_dependency_versions": {
+    "google-genai": "3.9.0",
+    "jsonschema": "4.19.2"
+  },
+  "methodological_limits": [
+    "Independent manual work before LLM is not established.",
+    "Names and individual authorship need participant confirmation.",
+    "P12 results belong to the original experimental version; future changes need new evaluation."
+  ],
+  "updates": [
+    {
+      "at_utc": "2026-12-10T21:23:51.915801+00:00",
+      "reason": "User clarified a three-member team, one article each; delegated source checking.",
+      "prior_current_code": {
+        "run.py": "8394b51a56f73a0bd7ad20bf1d6ff469e7cc5b76a91f10a1c6fc88289c8c1384",
+        "cli.py": "c33379917e5989dd789f491e5fb96d82c07c48fb750d40c89fc8f07e8a4ff050",
+        "src/agent.py": "a26ee837eae0d987d2cf0fba3667d4cfaf293b5b710633eb4d8f48d084b247ed",
+        "src/baseline.py": "217ccf5832956566f23728653cdb930b61418fc0c5f037a01a3517c7b220ad2e",
+        "src/credentials.py": "7e13c6796b6cbe08b12311fd0ca46341d89f6a8aee02337e78db2483903a2069",
+        "src/llm.py": "05e7f15e4c1a5f01adac8c7d9713b38e29450d85cf06668350603efb08a1c1ac",
+        "src/paper_loader.py": "52ba594e6c1fa40950f703d8b986f0ab6f1609b169a02451646e6032a4f1662e",
+        "src/prompts.py": "d1b28b2c102c07c317a473d42a0aa5fc78063e10c7aa08f5764dd6a2d479d331",
+        "src/retrieval.py": "4b927f39c704dbc875b5223d752cc842057d67ee192480fda1339edaec373dd8",
+        "src/validation.py": "76b9ab9c1d0d18e6b3e4b5298a3e116d0666929a3c238a37acf0d20dc8adef69",
+        "src/verification.py": "d17bbf5166acf8508ca9baf80d8fd01a018fc7bdeeeb3f0ee6894b36e9a1bb3e",
+        "scripts/annotate_human.py": "c29a3564d9b021d8ca66e459b08a912e56bc43f544e2f6b9690a37f6117e2079",
+        "scripts/audit_project.py": "3d85f849992c46a50094355e99ee6cddce74e50463004ed8d02649b25e74733e",
+        "scripts/build_report.py": "f88878fd3f68df39043865af01136c781628bcde7d22ce247170808cb058ac75",
+        "scripts/check_frozen.py": "94ed23ebfff3cf4845e188d85f62a4457eb2e0112bfa075179f9b491264c6163",
+        "scripts/check_submission.py": "f9911ab5eb77b6da5f59718008f86245e0259d541a492298429341d333a8f5b0",
+        "scripts/enrich_p08.py": "24496dbbd1da4843777e899eb6e746bddb4430b58c928a6aa35a90f45193c640",
+        "scripts/enrich_p24.py": "03e1ec8416e266c8f37decbd9df347c1cbdd1707da3bd269c8a8b667e06ff692",
+        "scripts/metrics_extra.py": "859683b8fe9749b75e07e24b1a4dd5977efa3d7e01cb8db0caf52e04aa616237",
+        "scripts/prepare_p12.py": "74c5040e1adf21dfbbd9380dca874eefb6fddc1b4e8ceb5f2cbaf1351ac5f4ba",
+        "scripts/prepare_papers.py": "5c2163021b8eedcf373010fea33e0e3d0ffb0a98f33ce8fc6e8b3ae5e29f7c2b",
+        "scripts/provenance.py": "1774c0da29f18b6e76c80c7aca4e70f078ce0d5d540b8fdf2bbd38b5a45545f7",
+        "scripts/reproduce_experiment.py": "09c52343bde5bf88e815e01e6b9a652efa6542317b1393ddc5ee4af210da4371",
+        "scripts/run_experiments.py": "58cdfcf99c6233d4c96a7361049e2c1f9aad099271d4077d2cb0e1d608e14a12",
+        "scripts/runtime_config.py": "28437de2b07616b809f308fcb5fe91394de97c36b1ddc18b240cfcbbff861267",
+        "scripts/score.py": "283aa1da32382b9150746b501af48e75aa935f803968d69d11b16f551bbbec48",
+        "scripts/validate.py": "95c2e0e315018eadcf2b8aebcf494e0bbb6c23d24472fb53030749310080e402",
+        "tests/test_agent.py": "b94f8fc2757b6de72bf909f69b3e94b56112bbdb929ccb3f5ac60de09eeb6a8b",
+        "tests/test_delivery.py": "bf6efc1a5d5462f7a3f6bdeb597a05049cc20f1c1dcd865ff1a8834f668ef989",
+        "tests/test_google.py": "ca570c3861cb643e0c8e0a7699443737fbeb24353b4eecd42d2e14b2fef51678",
+        "tests/test_integrity.py": "bc4697818ab2e991b7f52455baecbb2028fd205b37b5a5fcb71742f12418eca1",
+        "tests/test_participant1.py": "ea9aca46e7001f19632cd4247d8830ea100664ed389a3645c9d946e2b1f18c83",
+        "tests/test_participant2.py": "f622d3aed3209210f80524b9132dd1805e6e37f6b4fc4ca11968e1facb993c16",
+        "tests/test_preparation.py": "8e81240f404ce2299930675385ee97dd462d5d5eabc546fcd5a2f2bc2b8d45df",
+        "tests/test_resume.py": "a5e8313a4d62af3de79daac1338f0b9f60044668b1f2777a42b2875661897efa",
+        "tests/test_retrieval.py": "26803266aa2559fc65429286987db1201a1f77d67cf8b94ee5abfa60c3554552",
+        "tests/test_score.py": "cb6ebbecbe69325e28c957d19ecdf056e3c2974886ad1f700974bdbe95b676ca"
+      },
+      "changes": [
+        "Assigned P08/P24/P12 to student_01/student_02/student_03 in a shared team configuration and CLI.",
+        "Completed and validated 36 assistant source-check records; removed estimated human timings.",
+        "Updated report and responsibility tables; removed editorial completion checklist.",
+        "Original manual/review/final authorship and all experimental artifacts preserved."
+      ]
+    },
+    {
+      "at_utc": "2026-12-10T21:29:22.511003+00:00",
+      "reason": "User explicitly corrected P12 annotation author to Шубина Мария (student_03).",
+      "annotation_author_corrections": [
+        {
+          "path": "data/submission/manual.jsonl",
+          "field": "annotator_id",
+          "records": 6,
+          "before_sha256": "821d73996f96fe9cea5fce757bd5790e049c2cb7c92f1004b047c41af0e98cd2",
+          "after_sha256": "aef3cd535bc7890a49b04840f75477e0287124db0b39f49c0608f5f8e6bf2293"
+        },
+        {
+          "path": "data/submission/reviews.jsonl",
+          "field": "author_id",
+          "records": 6,
+          "before_sha256": "946a62c077c503494652862dcb408e8ff3f292a47dd2de8adb6d4a1d6666fdeb",
+          "after_sha256": "de7c44e3e2dd61d879d156b9d5254af851d808d0e55a329abb693f1cb9af303b"
+        },
+        {
+          "path": "data/submission/final_annotations.jsonl",
+          "field": "annotator_id",
+          "records": 6,
+          "before_sha256": "d215d3e140c182f7f060e945a86df2f7d9be2c7804c48db7c383679ba79f4d5d",
+          "after_sha256": "1df5c415db2d6d7aca93aa661cb59e92a7283d54bc45b73632d57676743f30a5"
+        }
+      ],
+      "unchanged_fields": [
+        "verdict",
+        "supporting_eids",
+        "rationale",
+        "human_minutes",
+        "reviewer_id"
+      ]
+    },
+    {
+      "at_utc": "2026-12-10T21:32:54.054928+00:00",
+      "reason": "User assigned responsible source-review participants: P08 student_01, P12 student_03, P24 student_02.",
+      "previous_source_review_hashes": {
+        "data/source_reviews/agent_corrected.jsonl": "591ae3d648f7466931486e7906699f965b8a5714d91540d69d1a5c0d2203d375",
+        "data/source_reviews/llm_corrected.jsonl": "0d1bb0a8630de64b1302a6c4c30bc153a08992a4b4b152e4e6e2b9af5b9768f8",
+        "data/source_reviews/p24_04_calculation.json": "171cc7989e2264ccfac039cd1e0bd311839abb2a66cadda6c2a2dac0e87bf4aa"
+      },
+      "changes": [
+        "Updated reviewer_id and reviewer_name in 36 source-review records.",
+        "Recorded responsibility separately from source_check_performed_by=codex and source_check_kind=assistant.",
+        "Updated validator, provenance regression test and report wording."
+      ]
+    },
+    {
+      "at_utc": "2026-12-10T21:35:43.027365+00:00",
+      "reason": "User requested approximate human review duration in source-review JSONL.",
+      "previous_source_review_hashes": {
+        "data/source_reviews/agent_corrected.jsonl": "5944f90bf460789b0c42b9f276baaed0f199e690e0454f6a2704d2ff39a10412",
+        "data/source_reviews/llm_corrected.jsonl": "a96ddaeb93c2259d19b52148cfab8a6e02d19bcafff9ee2d93c2e570e8d6dc08"
+      },
+      "changes": [
+        "Added estimated_human_minutes (3–10 minutes per response) and time_status=estimated to 36 records.",
+        "Estimates are planning values, equal across methods for each claim; they are not observations or evidence of time savings.",
+        "Actual human_minutes and human-time metrics remain unchanged."
+      ],
+      "validation": "6 team/source-review tests passed; all 36 source reviews validated."
+    },
+    {
+      "at_utc": "2026-12-10T21:45:31.740167+00:00",
+      "reason": "User confirmed reviewing all records and actually spending the recorded human_minutes; requested submission placement and validator update.",
+      "previous_source_review_hashes": {
+        "data/source_reviews/agent_corrected.jsonl": "035f95f60874f46139d99ef0c48d701593f7e746ee006021db07ecf4fa9c182b",
+        "data/source_reviews/llm_corrected.jsonl": "48407448b458ab06df6801102643647a3e3cc4547840501e2e35ea23d8b98c2d"
+      },
+      "changes": [
+        "Placed 18 llm_corrected and 18 agent_corrected records in data/submission, adding method and annotator_id.",
+        "Human review status is resolved and time_status is participant_reported_actual.",
+        "Supplementary validator accepts team-confirmed reviews without requiring the removed assistant-only fields and verifies submitted/source copy agreement.",
+        "Final report includes actual reported review time and correction counts."
+      ],
+      "validation": "60 tests passed; strict schema and submission checks passed."
+    },
+    {
+      "at_utc": "2026-12-10T21:52:16.668732+00:00",
+      "reason": "Validated current files after user removed optional provenance fields from six P24 manual annotations.",
+      "manual_metadata_update": {
+        "path": "data/submission/manual.jsonl",
+        "before_sha256": "aef3cd535bc7890a49b04840f75477e0287124db0b39f49c0608f5f8e6bf2293",
+        "after_sha256": "8cf830ed92c564b72cb06b15371602f90f957fa85b602171a884466b9e10e23a",
+        "records": [
+          "P24_01",
+          "P24_02",
+          "P24_03",
+          "P24_04",
+          "P24_05",
+          "P24_06"
+        ],
+        "changed_fields": [
+          "provenance"
+        ],
+        "verification": "Restoring only the optional provenance fields in memory reproduces the earlier file hash; substantive annotation fields are unchanged."
+      },
+      "report_wording": "Clarified that metadata mentioning AI assistance does not establish when it occurred relative to independent reading.",
+      "validation": "60 tests passed; strict schemas, submission completeness, source-review and experimental-code checks passed."
+    }
+  ],
+  "current_configuration": {
+    "data/submission/team.json": "c049996ac3cebc9bde6450ca77d235468a018ab7f3e83bcc14158d9aa4879f6c"
+  },
+  "source_review_artifacts": {
+    "data/source_reviews/agent_corrected.jsonl": "9382411d6325fa8f398ff84ca006eacffea2f5060609a7760ae10f47b617b108",
+    "data/source_reviews/llm_corrected.jsonl": "13eef31334f55e1aa1eb62ee375749050534b0d6aa40719f7f479d32193dc7a9"
+  }
+}

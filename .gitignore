@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+src/local_settings.py
+# Keep submitted logs and the exact code used for the saved experiment.
+outputs/*
+!outputs/experiment_code/

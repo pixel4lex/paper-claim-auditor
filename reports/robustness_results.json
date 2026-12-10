@@ -1,0 +1,230 @@
+{
+  "claim_paraphrase": {
+    "count": 8,
+    "verdict_same": {
+      "numerator": 7,
+      "denominator": 8,
+      "fraction": 0.875
+    },
+    "evidence_same": {
+      "numerator": 4,
+      "denominator": 8,
+      "fraction": 0.5
+    },
+    "original_correct": {
+      "numerator": 8,
+      "denominator": 8,
+      "fraction": 1.0
+    },
+    "variant_correct": {
+      "numerator": 7,
+      "denominator": 8,
+      "fraction": 0.875
+    },
+    "mean_evidence_jaccard": 0.6875,
+    "details": [
+      {
+        "source": "P08_01",
+        "variant": "P08_01_rephrase",
+        "verdict_same": true,
+        "evidence_same": true,
+        "evidence_jaccard": 1.0,
+        "original_correct": true,
+        "variant_correct": true,
+        "original_rationale": "Block b0424 directly states that for CoT quality, Kimi k1.5 achieves the highest F1 score.",
+        "variant_rationale": "В блоке b0424 указано: 'For CoT quality, Kimi k1.5 achieves the highest F1 score', что полностью подтверждает утверждение для MME-CoT benchmark."
+      },
+      {
+        "source": "P08_02",
+        "variant": "P08_02_rephrase",
+        "verdict_same": false,
+        "evidence_same": false,
+        "evidence_jaccard": 0.25,
+        "original_correct": true,
+        "variant_correct": false,
+        "original_rationale": "В блоке b0427 указано, что QVQ превосходит Qwen2-VL-72B на 5.8%. Согласно Table 2 (b0442 и b0440), F1 для QVQ-72B равна 62.0, а для Qwen2-VL-72B равна 56.2 (разница 62.0 - 56.2 = 5.8 пунктов).",
+        "variant_rationale": "Claim uses 5.8 points, whereas b0427 states QVQ surpasses its base model by 5.8% (percentage increase/difference), and b0153 states QVQ surpasses Qwen2-VL-72B by 6.8% in F1 Score."
+      },
+      {
+        "source": "P08_04",
+        "variant": "P08_04_rephrase",
+        "verdict_same": true,
+        "evidence_same": false,
+        "evidence_jaccard": 0.5,
+        "original_correct": true,
+        "variant_correct": true,
+        "original_rationale": "Table 2 (bid b0436) explicitly lists Stability = -6.8 for InternVL2.5-8B, which measures performance on perception tasks.",
+        "variant_rationale": "Table 2 (b0436) and text (b0469) confirm that InternVL2.5-8B achieves a stability score of -6.8 on perception tasks in the MME-CoT benchmark."
+      },
+      {
+        "source": "P08_06",
+        "variant": "P08_06_rephrase",
+        "verdict_same": true,
+        "evidence_same": true,
+        "evidence_jaccard": 1.0,
+        "original_correct": true,
+        "variant_correct": true,
+        "original_rationale": "Block b0471 explicitly states that QVQ and Virgo achieve reflection quality scores of about 60%, meaning approximately 40% of reflection attempts fail to contribute meaningfully to answer accuracy.",
+        "variant_rationale": "Block b0471 explicitly states that QVQ and Virgo achieve reflection quality scores of only about 60%, indicating that approximately 40% of reflection attempts fail to contribute meaningfully to answer accuracy."
+      },
+      {
+        "source": "P24_01",
+        "variant": "P24_01_rephrase",
+        "verdict_same": true,
+        "evidence_same": true,
+        "evidence_jaccard": 1.0,
+        "original_correct": true,
+        "variant_correct": true,
+        "original_rationale": "Claim is warranted by Table 2 and text block b0072: for Qwen2.5-7B-Instruct on WebShop, training on easy tasks (Ueasy, bid b0094) achieves 77.5 on the hard test set compared to 17.4 for the base model (bid b0093), yielding a difference of 77.5 - 17.4 = 60.1 points.",
+        "variant_rationale": "Claim is supported by text b0072 and Table 2 (b0093 and b0094): Qwen2.5-7B-Instruct base model WebShop hard score is 17.4 (b0093), and training on easy tasks (train w/ Ueasy) yields 77.5 (b0094). The difference is 77.5 - 17.4 = 60.1 points."
+      },
+      {
+        "source": "P24_02",
+        "variant": "P24_02_rephrase",
+        "verdict_same": true,
+        "evidence_same": false,
+        "evidence_jaccard": 0.5,
+        "original_correct": true,
+        "variant_correct": true,
+        "original_rationale": "Table 2 and text (b0072-b0073) confirm that for Qwen2.5-3B-Instruct on AlfWorld, training on Uhard (b0089, 93.8) outperforms training on Ueasy (b0088, 85.1) on the full test set ('AlfWorld all') by 8.7 points (93.8 - 85.1 = 8.7).",
+        "variant_rationale": "In Table 2, for Qwen2.5-3B-Instruct in AlfWorld, training on hard tasks (train w/ Uhard, bid b0089) achieves AlfWorld all = 93.8, while training on easy tasks (train w/ Ueasy, bid b0088) achieves AlfWorld all = 85.1. The difference 93.8 - 85.1 = 8.7 points higher on the full test set ('all'), matching the claim."
+      },
+      {
+        "source": "P24_03",
+        "variant": "P24_03_rephrase",
+        "verdict_same": true,
+        "evidence_same": true,
+        "evidence_jaccard": 1.0,
+        "original_correct": true,
+        "variant_correct": true,
+        "original_rationale": "Для Qwen2.5-3B-Instruct на BabyAI easy-to-hard curriculum (Ueasy + Uhard = 89.3, bid b0091) превосходит easy-only (Ueasy = 87.3, bid b0088) на 2.0 пункта и hard-only (Uhard = 86.0, bid b0089) на 3.3 пункта на полном тестовом наборе (BabyAI all), что подтверждается текстом (b0074).",
+        "variant_rationale": "В таблице 2 и тексте (блок b0074) для Qwen2.5-3B-Instruct на BabyAI значения full test set (BabyAI all) составляют: sequential training (Ueasy + Uhard) = 89.3 (b0091), easy-only (train w/ Ueasy) = 87.3 (b0088), hard-only (train w/ Uhard) = 86.0 (b0089). Разница 89.3 - 87.3 = 2.0 (выше easy-only на 2.0 пункта) и 89.3 - 86.0 = 3.3 (выше hard-only на 3.3 пункта), что полностью подтверждает утверждение."
+      },
+      {
+        "source": "P24_06",
+        "variant": "P24_06_rephrase",
+        "verdict_same": true,
+        "evidence_same": false,
+        "evidence_jaccard": 0.25,
+        "original_correct": true,
+        "variant_correct": true,
+        "original_rationale": "The claim is supported by Table 11 and text block b0132: TextCraft performance increases from 80.88 (b1009 upstream TEXTCRAFT; no downstream) to 82.50 (b1001 upstream WEBSHOP; downstream TEXTCRAFT), while WebShop shifts from 86.50 (b0999 upstream WEBSHOP; no downstream) to 86.32 (b1001 upstream WEBSHOP; downstream TEXTCRAFT).",
+        "variant_rationale": "Блок b0132 напрямую подтверждает утверждение: при последовательном обучении Qwen2.5-7B-Instruct сначала на WebShop, а затем на TextCraft производительность на TextCraft повышается с 80.88 до 82.50, а на WebShop меняется с 86.5 (в клейме 86.50) до 86.32."
+      }
+    ]
+  },
+  "article_format": {
+    "count": 8,
+    "verdict_same": {
+      "numerator": 8,
+      "denominator": 8,
+      "fraction": 1.0
+    },
+    "evidence_same": {
+      "numerator": 5,
+      "denominator": 8,
+      "fraction": 0.625
+    },
+    "original_correct": {
+      "numerator": 8,
+      "denominator": 8,
+      "fraction": 1.0
+    },
+    "variant_correct": {
+      "numerator": 8,
+      "denominator": 8,
+      "fraction": 1.0
+    },
+    "mean_evidence_jaccard": 0.875,
+    "details": [
+      {
+        "source": "P08_01",
+        "variant": "P08_01_format",
+        "verdict_same": true,
+        "evidence_same": true,
+        "evidence_jaccard": 1.0,
+        "original_correct": true,
+        "variant_correct": true,
+        "original_rationale": "Block b0424 directly states that for CoT quality, Kimi k1.5 achieves the highest F1 score.",
+        "variant_rationale": "Block b0424 explicitly states: 'For CoT quality, Kimi k1.5 achieves the highest F1 score.' This directly supports the claim that Kimi k1.5 achieves the highest F1 score for CoT quality among evaluated models in MME-CoT."
+      },
+      {
+        "source": "P08_02",
+        "variant": "P08_02_format",
+        "verdict_same": true,
+        "evidence_same": true,
+        "evidence_jaccard": 1.0,
+        "original_correct": true,
+        "variant_correct": true,
+        "original_rationale": "В блоке b0427 указано, что QVQ превосходит Qwen2-VL-72B на 5.8%. Согласно Table 2 (b0442 и b0440), F1 для QVQ-72B равна 62.0, а для Qwen2-VL-72B равна 56.2 (разница 62.0 - 56.2 = 5.8 пунктов).",
+        "variant_rationale": "В блоке b0427 и текстах утверждается превосходство QVQ-72B над базовой моделью Qwen2-VL-72B на 5.8%. Из Table 2 (b0442 и b0440) для F1: QVQ-72B = 62.0 и Qwen2-VL-72B = 56.2, разность равна 62.0 - 56.2 = 5.8 баллов."
+      },
+      {
+        "source": "P08_04",
+        "variant": "P08_04_format",
+        "verdict_same": true,
+        "evidence_same": true,
+        "evidence_jaccard": 1.0,
+        "original_correct": true,
+        "variant_correct": true,
+        "original_rationale": "Table 2 (bid b0436) explicitly lists Stability = -6.8 for InternVL2.5-8B, which measures performance on perception tasks.",
+        "variant_rationale": "В таблице 2 (блок b0436) для модели InternVL2.5-8B указано Stability = -6.8, что подтверждает утверждение о стабильности на перцептивных задачах в MME-CoT."
+      },
+      {
+        "source": "P08_06",
+        "variant": "P08_06_format",
+        "verdict_same": true,
+        "evidence_same": false,
+        "evidence_jaccard": 0.5,
+        "original_correct": true,
+        "variant_correct": true,
+        "original_rationale": "Block b0471 explicitly states that QVQ and Virgo achieve reflection quality scores of about 60%, meaning approximately 40% of reflection attempts fail to contribute meaningfully to answer accuracy.",
+        "variant_rationale": "Block b0471 explicitly states that QVQ and Virgo achieve reflection quality scores of about 60%, meaning approximately 40% fail to contribute meaningfully to accuracy, which is further supported by b0154 stating 'Around 30% to 40% of reflection steps fail to help answer questions'."
+      },
+      {
+        "source": "P24_01",
+        "variant": "P24_01_format",
+        "verdict_same": true,
+        "evidence_same": true,
+        "evidence_jaccard": 1.0,
+        "original_correct": true,
+        "variant_correct": true,
+        "original_rationale": "Claim is warranted by Table 2 and text block b0072: for Qwen2.5-7B-Instruct on WebShop, training on easy tasks (Ueasy, bid b0094) achieves 77.5 on the hard test set compared to 17.4 for the base model (bid b0093), yielding a difference of 77.5 - 17.4 = 60.1 points.",
+        "variant_rationale": "Table 2 shows Qwen2.5-7B-Instruct base model WebShop hard = 17.4 (b0093) and trained on Ueasy WebShop hard = 77.5 (b0094). The difference 77.5 - 17.4 = 60.1 points, which matches b0072."
+      },
+      {
+        "source": "P24_02",
+        "variant": "P24_02_format",
+        "verdict_same": true,
+        "evidence_same": false,
+        "evidence_jaccard": 0.75,
+        "original_correct": true,
+        "variant_correct": true,
+        "original_rationale": "Table 2 and text (b0072-b0073) confirm that for Qwen2.5-3B-Instruct on AlfWorld, training on Uhard (b0089, 93.8) outperforms training on Ueasy (b0088, 85.1) on the full test set ('AlfWorld all') by 8.7 points (93.8 - 85.1 = 8.7).",
+        "variant_rationale": "For Qwen2.5-3B-Instruct on AlfWorld, training on Uhard (b0089) achieves 93.8 on 'AlfWorld all' (full test set), while training on Ueasy (b0088) achieves 85.1, yielding a difference of 93.8 - 85.1 = 8.7 points in favor of training on hard tasks, as supported by text block b0073."
+      },
+      {
+        "source": "P24_03",
+        "variant": "P24_03_format",
+        "verdict_same": true,
+        "evidence_same": true,
+        "evidence_jaccard": 1.0,
+        "original_correct": true,
+        "variant_correct": true,
+        "original_rationale": "Для Qwen2.5-3B-Instruct на BabyAI easy-to-hard curriculum (Ueasy + Uhard = 89.3, bid b0091) превосходит easy-only (Ueasy = 87.3, bid b0088) на 2.0 пункта и hard-only (Uhard = 86.0, bid b0089) на 3.3 пункта на полном тестовом наборе (BabyAI all), что подтверждается текстом (b0074).",
+        "variant_rationale": "Claim is supported by text b0074 and Table 2 (b0088, b0089, b0091). For Qwen2.5-3B-Instruct on BabyAI all (full test set), easy-to-hard curriculum (Ueasy + Uhard) achieves 89.3, whereas easy-only (Ueasy) achieves 87.3 (difference +2.0 points) and hard-only (Uhard) achieves 86.0 (difference +3.3 points)."
+      },
+      {
+        "source": "P24_06",
+        "variant": "P24_06_format",
+        "verdict_same": true,
+        "evidence_same": false,
+        "evidence_jaccard": 0.75,
+        "original_correct": true,
+        "variant_correct": true,
+        "original_rationale": "The claim is supported by Table 11 and text block b0132: TextCraft performance increases from 80.88 (b1009 upstream TEXTCRAFT; no downstream) to 82.50 (b1001 upstream WEBSHOP; downstream TEXTCRAFT), while WebShop shifts from 86.50 (b0999 upstream WEBSHOP; no downstream) to 86.32 (b1001 upstream WEBSHOP; downstream TEXTCRAFT).",
+        "variant_rationale": "В блоке b0132 и таблице Table 11 (b1001 и b0999) подтверждено, что последовательное обучение Qwen2.5-7B-Instruct (upstream WEBSHOP, downstream TEXTCRAFT) повышает производительность TextCraft с 80.88 до 82.50, а WebShop изменяется с 86.50 до 86.32."
+      }
+    ]
+  }
+}

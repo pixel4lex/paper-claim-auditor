@@ -1,0 +1,33 @@
+{
+  "members": [
+    {
+      "participant_id": "student_01",
+      "paper_id": "P08",
+      "components": [
+        "src/paper_loader.py",
+        "src/retrieval.py"
+      ],
+      "review_paper_id": "P24",
+      "full_name": "Коваленко Алексей"
+    },
+    {
+      "participant_id": "student_02",
+      "paper_id": "P24",
+      "components": [
+        "src/verification.py"
+      ],
+      "review_paper_id": "P12",
+      "full_name": "Бердникова Валерия"
+    },
+    {
+      "participant_id": "student_03",
+      "paper_id": "P12",
+      "components": [
+        "src/agent.py",
+        "src/validation.py"
+      ],
+      "review_paper_id": "P08",
+      "full_name": "Шубина Мария"
+    }
+  ]
+}

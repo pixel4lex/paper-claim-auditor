@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "prediction",
+  "type": "object",
+  "properties": {
+    "instance_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verdict": {
+      "enum": [
+        "warranted",
+        "overclaimed",
+        "contradicted",
+        "insufficient"
+      ]
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "predicted_eids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "issue_tags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "numerical_inconsistency",
+          "unsupported_generalization",
+          "evidence_missing_or_incomplete",
+          "comparison_not_supported",
+          "mismatched_experimental_conditions",
+          "other"
+        ]
+      }
+    },
+    "rationale_short": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "instance_id",
+    "verdict",
+    "confidence",
+    "predicted_eids",
+    "issue_tags",
+    "rationale_short"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "verdict": {
+            "not": {
+              "const": "insufficient"
+            }
+          }
+        },
+        "required": [
+          "verdict"
+        ]
+      },
+      "then": {
+        "properties": {
+          "predicted_eids": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

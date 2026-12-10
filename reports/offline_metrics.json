@@ -1,0 +1,2023 @@
+{
+  "generated_at_utc": "2026-12-10T21:52:18.362781+00:00",
+  "papers": [
+    {
+      "paper_id": "P08",
+      "title": "MME-CoT: Benchmarking Chain-of-Thought in Large Multimodal Models for Reasoning Quality, Robustness, and Efficiency",
+      "pages": 38,
+      "blocks": 1384,
+      "claims": 6
+    },
+    {
+      "paper_id": "P12",
+      "title": "ReTRE: Benchmarking LLM Transfer Robustness with Structure-Preserving Variants",
+      "pages": 12,
+      "blocks": 232,
+      "claims": 6
+    },
+    {
+      "paper_id": "P24",
+      "title": "Does Reinforcement Fine-Tuning Improve Generalization of LLM Agents? An Empirical Study",
+      "pages": 23,
+      "blocks": 1023,
+      "claims": 6
+    }
+  ],
+  "team": [
+    {
+      "participant_id": "student_01",
+      "paper_id": "P08",
+      "components": [
+        "src/paper_loader.py",
+        "src/retrieval.py"
+      ],
+      "review_paper_id": "P24",
+      "full_name": "Коваленко Алексей"
+    },
+    {
+      "participant_id": "student_02",
+      "paper_id": "P24",
+      "components": [
+        "src/verification.py"
+      ],
+      "review_paper_id": "P12",
+      "full_name": "Бердникова Валерия"
+    },
+    {
+      "participant_id": "student_03",
+      "paper_id": "P12",
+      "components": [
+        "src/agent.py",
+        "src/validation.py"
+      ],
+      "review_paper_id": "P08",
+      "full_name": "Шубина Мария"
+    }
+  ],
+  "source_reviews": {
+    "reviewer_kind": "participant",
+    "time_status": "participant_reported_actual",
+    "methods": {
+      "llm": {
+        "checked": 18,
+        "verdict_changes": 4,
+        "evidence_changes": 15,
+        "total_human_minutes": 105,
+        "mean_human_minutes": 5.833333333333333
+      },
+      "agent": {
+        "checked": 18,
+        "verdict_changes": 2,
+        "evidence_changes": 12,
+        "total_human_minutes": 105,
+        "mean_human_minutes": 5.833333333333333
+      }
+    }
+  },
+  "submission": {
+    "ok": true,
+    "counts": {
+      "inputs": 18,
+      "team_members": 3,
+      "data/submission/llm_raw.jsonl": 18,
+      "data/submission/agent_raw.jsonl": 18,
+      "data/submission/manual.jsonl": 18,
+      "data/submission/llm_corrected.jsonl": 18,
+      "data/submission/agent_corrected.jsonl": 18,
+      "data/submission/reviews.jsonl": 18,
+      "data/submission/final_annotations.jsonl": 18,
+      "data/robustness/predictions.jsonl": 16,
+      "data/robustness/original_predictions.jsonl": 8,
+      "data/submission/inputs.jsonl": 18,
+      "data/submission/paper_sources.jsonl": 3,
+      "data/robustness/inputs.jsonl": 16,
+      "data/robustness/manifest.jsonl": 16
+    },
+    "errors": []
+  },
+  "schemas": {
+    "ok": true,
+    "errors": [],
+    "pending": [],
+    "counts": {
+      "data/submission/inputs.jsonl": 18,
+      "data/submission/paper_sources.jsonl": 3,
+      "data/submission/llm_raw.jsonl": 18,
+      "data/submission/agent_raw.jsonl": 18,
+      "data/submission/manual.jsonl": 18,
+      "data/submission/llm_corrected.jsonl": 18,
+      "data/submission/agent_corrected.jsonl": 18,
+      "data/submission/reviews.jsonl": 18,
+      "data/submission/final_annotations.jsonl": 18,
+      "data/robustness/inputs.jsonl": 16,
+      "data/robustness/manifest.jsonl": 16
+    }
+  },
+  "strict_schemas": {
+    "ok": true,
+    "errors": [],
+    "pending": [],
+    "counts": {
+      "data/submission/inputs.jsonl": 18,
+      "data/submission/paper_sources.jsonl": 3,
+      "data/submission/llm_raw.jsonl": 18,
+      "data/submission/agent_raw.jsonl": 18,
+      "data/submission/manual.jsonl": 18,
+      "data/submission/llm_corrected.jsonl": 18,
+      "data/submission/agent_corrected.jsonl": 18,
+      "data/submission/reviews.jsonl": 18,
+      "data/submission/final_annotations.jsonl": 18,
+      "data/robustness/inputs.jsonl": 16,
+      "data/robustness/manifest.jsonl": 16,
+      "data/robustness/predictions.jsonl": 16,
+      "data/robustness/original_predictions.jsonl": 8
+    }
+  },
+  "missing_results": [],
+  "manual": {
+    "count": 18,
+    "minutes": 166
+  },
+  "reviews": {
+    "count": 18,
+    "minutes": 226,
+    "initial_agreements": 17
+  },
+  "final": {
+    "count": 18,
+    "verdicts": {
+      "warranted": 16,
+      "contradicted": 2
+    }
+  },
+  "recheck_minutes": 6,
+  "retrieval": {
+    "bm25@12": {
+      "groups": {
+        "all": {
+          "claims": 18,
+          "matched": 45,
+          "reference": 81,
+          "recall": 0.5555555555555556
+        },
+        "development": {
+          "claims": 12,
+          "matched": 29,
+          "reference": 53,
+          "recall": 0.5471698113207547
+        },
+        "control": {
+          "claims": 6,
+          "matched": 16,
+          "reference": 28,
+          "recall": 0.5714285714285714
+        }
+      },
+      "details": [
+        {
+          "instance_id": "P08_01",
+          "paper_id": "P08",
+          "shown": 12,
+          "matched": 2,
+          "reference": 5
+        },
+        {
+          "instance_id": "P08_02",
+          "paper_id": "P08",
+          "shown": 12,
+          "matched": 2,
+          "reference": 4
+        },
+        {
+          "instance_id": "P08_03",
+          "paper_id": "P08",
+          "shown": 12,
+          "matched": 3,
+          "reference": 5
+        },
+        {
+          "instance_id": "P08_04",
+          "paper_id": "P08",
+          "shown": 12,
+          "matched": 3,
+          "reference": 4
+        },
+        {
+          "instance_id": "P08_05",
+          "paper_id": "P08",
+          "shown": 12,
+          "matched": 2,
+          "reference": 3
+        },
+        {
+          "instance_id": "P08_06",
+          "paper_id": "P08",
+          "shown": 12,
+          "matched": 3,
+          "reference": 5
+        },
+        {
+          "instance_id": "P24_01",
+          "paper_id": "P24",
+          "shown": 12,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P24_02",
+          "paper_id": "P24",
+          "shown": 12,
+          "matched": 1,
+          "reference": 2
+        },
+        {
+          "instance_id": "P24_03",
+          "paper_id": "P24",
+          "shown": 12,
+          "matched": 4,
+          "reference": 4
+        },
+        {
+          "instance_id": "P24_04",
+          "paper_id": "P24",
+          "shown": 12,
+          "matched": 1,
+          "reference": 11
+        },
+        {
+          "instance_id": "P24_05",
+          "paper_id": "P24",
+          "shown": 12,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P24_06",
+          "paper_id": "P24",
+          "shown": 12,
+          "matched": 2,
+          "reference": 4
+        },
+        {
+          "instance_id": "P12_01",
+          "paper_id": "P12",
+          "shown": 12,
+          "matched": 3,
+          "reference": 8
+        },
+        {
+          "instance_id": "P12_02",
+          "paper_id": "P12",
+          "shown": 12,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P12_03",
+          "paper_id": "P12",
+          "shown": 12,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P12_04",
+          "paper_id": "P12",
+          "shown": 12,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P12_05",
+          "paper_id": "P12",
+          "shown": 12,
+          "matched": 2,
+          "reference": 2
+        },
+        {
+          "instance_id": "P12_06",
+          "paper_id": "P12",
+          "shown": 12,
+          "matched": 2,
+          "reference": 9
+        }
+      ]
+    },
+    "bm25@24": {
+      "groups": {
+        "all": {
+          "claims": 18,
+          "matched": 54,
+          "reference": 81,
+          "recall": 0.6666666666666666
+        },
+        "development": {
+          "claims": 12,
+          "matched": 34,
+          "reference": 53,
+          "recall": 0.6415094339622641
+        },
+        "control": {
+          "claims": 6,
+          "matched": 20,
+          "reference": 28,
+          "recall": 0.7142857142857143
+        }
+      },
+      "details": [
+        {
+          "instance_id": "P08_01",
+          "paper_id": "P08",
+          "shown": 24,
+          "matched": 2,
+          "reference": 5
+        },
+        {
+          "instance_id": "P08_02",
+          "paper_id": "P08",
+          "shown": 24,
+          "matched": 4,
+          "reference": 4
+        },
+        {
+          "instance_id": "P08_03",
+          "paper_id": "P08",
+          "shown": 24,
+          "matched": 4,
+          "reference": 5
+        },
+        {
+          "instance_id": "P08_04",
+          "paper_id": "P08",
+          "shown": 24,
+          "matched": 3,
+          "reference": 4
+        },
+        {
+          "instance_id": "P08_05",
+          "paper_id": "P08",
+          "shown": 24,
+          "matched": 2,
+          "reference": 3
+        },
+        {
+          "instance_id": "P08_06",
+          "paper_id": "P08",
+          "shown": 24,
+          "matched": 3,
+          "reference": 5
+        },
+        {
+          "instance_id": "P24_01",
+          "paper_id": "P24",
+          "shown": 24,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P24_02",
+          "paper_id": "P24",
+          "shown": 24,
+          "matched": 2,
+          "reference": 2
+        },
+        {
+          "instance_id": "P24_03",
+          "paper_id": "P24",
+          "shown": 24,
+          "matched": 4,
+          "reference": 4
+        },
+        {
+          "instance_id": "P24_04",
+          "paper_id": "P24",
+          "shown": 24,
+          "matched": 1,
+          "reference": 11
+        },
+        {
+          "instance_id": "P24_05",
+          "paper_id": "P24",
+          "shown": 24,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P24_06",
+          "paper_id": "P24",
+          "shown": 24,
+          "matched": 3,
+          "reference": 4
+        },
+        {
+          "instance_id": "P12_01",
+          "paper_id": "P12",
+          "shown": 24,
+          "matched": 4,
+          "reference": 8
+        },
+        {
+          "instance_id": "P12_02",
+          "paper_id": "P12",
+          "shown": 24,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P12_03",
+          "paper_id": "P12",
+          "shown": 24,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P12_04",
+          "paper_id": "P12",
+          "shown": 24,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P12_05",
+          "paper_id": "P12",
+          "shown": 24,
+          "matched": 2,
+          "reference": 2
+        },
+        {
+          "instance_id": "P12_06",
+          "paper_id": "P12",
+          "shown": 24,
+          "matched": 5,
+          "reference": 9
+        }
+      ]
+    },
+    "comparative@12": {
+      "groups": {
+        "all": {
+          "claims": 18,
+          "matched": 60,
+          "reference": 81,
+          "recall": 0.7407407407407407
+        },
+        "development": {
+          "claims": 12,
+          "matched": 34,
+          "reference": 53,
+          "recall": 0.6415094339622641
+        },
+        "control": {
+          "claims": 6,
+          "matched": 26,
+          "reference": 28,
+          "recall": 0.9285714285714286
+        }
+      },
+      "details": [
+        {
+          "instance_id": "P08_01",
+          "paper_id": "P08",
+          "shown": 12,
+          "matched": 2,
+          "reference": 5
+        },
+        {
+          "instance_id": "P08_02",
+          "paper_id": "P08",
+          "shown": 12,
+          "matched": 4,
+          "reference": 4
+        },
+        {
+          "instance_id": "P08_03",
+          "paper_id": "P08",
+          "shown": 12,
+          "matched": 4,
+          "reference": 5
+        },
+        {
+          "instance_id": "P08_04",
+          "paper_id": "P08",
+          "shown": 12,
+          "matched": 3,
+          "reference": 4
+        },
+        {
+          "instance_id": "P08_05",
+          "paper_id": "P08",
+          "shown": 12,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P08_06",
+          "paper_id": "P08",
+          "shown": 12,
+          "matched": 3,
+          "reference": 5
+        },
+        {
+          "instance_id": "P24_01",
+          "paper_id": "P24",
+          "shown": 12,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P24_02",
+          "paper_id": "P24",
+          "shown": 12,
+          "matched": 2,
+          "reference": 2
+        },
+        {
+          "instance_id": "P24_03",
+          "paper_id": "P24",
+          "shown": 12,
+          "matched": 4,
+          "reference": 4
+        },
+        {
+          "instance_id": "P24_04",
+          "paper_id": "P24",
+          "shown": 12,
+          "matched": 1,
+          "reference": 11
+        },
+        {
+          "instance_id": "P24_05",
+          "paper_id": "P24",
+          "shown": 12,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P24_06",
+          "paper_id": "P24",
+          "shown": 12,
+          "matched": 2,
+          "reference": 4
+        },
+        {
+          "instance_id": "P12_01",
+          "paper_id": "P12",
+          "shown": 12,
+          "matched": 8,
+          "reference": 8
+        },
+        {
+          "instance_id": "P12_02",
+          "paper_id": "P12",
+          "shown": 12,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P12_03",
+          "paper_id": "P12",
+          "shown": 12,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P12_04",
+          "paper_id": "P12",
+          "shown": 12,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P12_05",
+          "paper_id": "P12",
+          "shown": 12,
+          "matched": 2,
+          "reference": 2
+        },
+        {
+          "instance_id": "P12_06",
+          "paper_id": "P12",
+          "shown": 12,
+          "matched": 7,
+          "reference": 9
+        }
+      ]
+    },
+    "comparative@24": {
+      "groups": {
+        "all": {
+          "claims": 18,
+          "matched": 62,
+          "reference": 81,
+          "recall": 0.7654320987654321
+        },
+        "development": {
+          "claims": 12,
+          "matched": 34,
+          "reference": 53,
+          "recall": 0.6415094339622641
+        },
+        "control": {
+          "claims": 6,
+          "matched": 28,
+          "reference": 28,
+          "recall": 1.0
+        }
+      },
+      "details": [
+        {
+          "instance_id": "P08_01",
+          "paper_id": "P08",
+          "shown": 24,
+          "matched": 2,
+          "reference": 5
+        },
+        {
+          "instance_id": "P08_02",
+          "paper_id": "P08",
+          "shown": 24,
+          "matched": 2,
+          "reference": 4
+        },
+        {
+          "instance_id": "P08_03",
+          "paper_id": "P08",
+          "shown": 24,
+          "matched": 5,
+          "reference": 5
+        },
+        {
+          "instance_id": "P08_04",
+          "paper_id": "P08",
+          "shown": 24,
+          "matched": 3,
+          "reference": 4
+        },
+        {
+          "instance_id": "P08_05",
+          "paper_id": "P08",
+          "shown": 24,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P08_06",
+          "paper_id": "P08",
+          "shown": 24,
+          "matched": 3,
+          "reference": 5
+        },
+        {
+          "instance_id": "P24_01",
+          "paper_id": "P24",
+          "shown": 24,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P24_02",
+          "paper_id": "P24",
+          "shown": 24,
+          "matched": 2,
+          "reference": 2
+        },
+        {
+          "instance_id": "P24_03",
+          "paper_id": "P24",
+          "shown": 24,
+          "matched": 4,
+          "reference": 4
+        },
+        {
+          "instance_id": "P24_04",
+          "paper_id": "P24",
+          "shown": 24,
+          "matched": 1,
+          "reference": 11
+        },
+        {
+          "instance_id": "P24_05",
+          "paper_id": "P24",
+          "shown": 24,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P24_06",
+          "paper_id": "P24",
+          "shown": 24,
+          "matched": 3,
+          "reference": 4
+        },
+        {
+          "instance_id": "P12_01",
+          "paper_id": "P12",
+          "shown": 24,
+          "matched": 8,
+          "reference": 8
+        },
+        {
+          "instance_id": "P12_02",
+          "paper_id": "P12",
+          "shown": 24,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P12_03",
+          "paper_id": "P12",
+          "shown": 24,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P12_04",
+          "paper_id": "P12",
+          "shown": 24,
+          "matched": 3,
+          "reference": 3
+        },
+        {
+          "instance_id": "P12_05",
+          "paper_id": "P12",
+          "shown": 24,
+          "matched": 2,
+          "reference": 2
+        },
+        {
+          "instance_id": "P12_06",
+          "paper_id": "P12",
+          "shown": 24,
+          "matched": 9,
+          "reference": 9
+        }
+      ]
+    }
+  },
+  "robustness_retrieval": {
+    "bm25": {
+      "summary": {
+        "claim_paraphrase": {
+          "count": 8,
+          "unchanged": 0,
+          "mean_jaccard": 0.6440934065934066
+        },
+        "article_format": {
+          "count": 8,
+          "unchanged": 8,
+          "mean_jaccard": 1.0
+        }
+      },
+      "details": [
+        {
+          "source": "P08_01",
+          "variant": "P08_01_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": false,
+          "order_same": false,
+          "jaccard": 0.5
+        },
+        {
+          "source": "P08_01",
+          "variant": "P08_01_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        },
+        {
+          "source": "P08_02",
+          "variant": "P08_02_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": false,
+          "order_same": false,
+          "jaccard": 0.2
+        },
+        {
+          "source": "P08_02",
+          "variant": "P08_02_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        },
+        {
+          "source": "P08_04",
+          "variant": "P08_04_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": false,
+          "order_same": false,
+          "jaccard": 0.8461538461538461
+        },
+        {
+          "source": "P08_04",
+          "variant": "P08_04_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        },
+        {
+          "source": "P08_06",
+          "variant": "P08_06_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": false,
+          "order_same": false,
+          "jaccard": 0.6
+        },
+        {
+          "source": "P08_06",
+          "variant": "P08_06_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        },
+        {
+          "source": "P24_01",
+          "variant": "P24_01_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": false,
+          "order_same": false,
+          "jaccard": 0.7142857142857143
+        },
+        {
+          "source": "P24_01",
+          "variant": "P24_01_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        },
+        {
+          "source": "P24_02",
+          "variant": "P24_02_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": false,
+          "order_same": false,
+          "jaccard": 0.6
+        },
+        {
+          "source": "P24_02",
+          "variant": "P24_02_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        },
+        {
+          "source": "P24_03",
+          "variant": "P24_03_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": false,
+          "order_same": false,
+          "jaccard": 0.8461538461538461
+        },
+        {
+          "source": "P24_03",
+          "variant": "P24_03_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        },
+        {
+          "source": "P24_06",
+          "variant": "P24_06_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": false,
+          "order_same": false,
+          "jaccard": 0.8461538461538461
+        },
+        {
+          "source": "P24_06",
+          "variant": "P24_06_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        }
+      ]
+    },
+    "comparative": {
+      "summary": {
+        "claim_paraphrase": {
+          "count": 8,
+          "unchanged": 1,
+          "mean_jaccard": 0.6673076923076923
+        },
+        "article_format": {
+          "count": 8,
+          "unchanged": 8,
+          "mean_jaccard": 1.0
+        }
+      },
+      "details": [
+        {
+          "source": "P08_01",
+          "variant": "P08_01_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": false,
+          "order_same": false,
+          "jaccard": 0.5
+        },
+        {
+          "source": "P08_01",
+          "variant": "P08_01_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        },
+        {
+          "source": "P08_02",
+          "variant": "P08_02_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": false,
+          "order_same": false,
+          "jaccard": 0.2
+        },
+        {
+          "source": "P08_02",
+          "variant": "P08_02_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        },
+        {
+          "source": "P08_04",
+          "variant": "P08_04_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": true,
+          "order_same": false,
+          "jaccard": 1.0
+        },
+        {
+          "source": "P08_04",
+          "variant": "P08_04_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        },
+        {
+          "source": "P08_06",
+          "variant": "P08_06_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": false,
+          "order_same": false,
+          "jaccard": 0.6
+        },
+        {
+          "source": "P08_06",
+          "variant": "P08_06_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        },
+        {
+          "source": "P24_01",
+          "variant": "P24_01_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": false,
+          "order_same": false,
+          "jaccard": 0.8461538461538461
+        },
+        {
+          "source": "P24_01",
+          "variant": "P24_01_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        },
+        {
+          "source": "P24_02",
+          "variant": "P24_02_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": false,
+          "order_same": false,
+          "jaccard": 0.5
+        },
+        {
+          "source": "P24_02",
+          "variant": "P24_02_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        },
+        {
+          "source": "P24_03",
+          "variant": "P24_03_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": false,
+          "order_same": false,
+          "jaccard": 0.8461538461538461
+        },
+        {
+          "source": "P24_03",
+          "variant": "P24_03_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        },
+        {
+          "source": "P24_06",
+          "variant": "P24_06_rephrase",
+          "transformation": "claim_paraphrase",
+          "set_same": false,
+          "order_same": false,
+          "jaccard": 0.8461538461538461
+        },
+        {
+          "source": "P24_06",
+          "variant": "P24_06_format",
+          "transformation": "article_format",
+          "set_same": true,
+          "order_same": true,
+          "jaccard": 1.0
+        }
+      ]
+    }
+  },
+  "completed_agent": {
+    "status": "completed_agent; paired methods and participant checks assessed in final_metrics",
+    "model": "gemini-3.5-flash-lite",
+    "reference": "data/submission/final_annotations.jsonl",
+    "reference_limitation": "Participant consensus reference; blind independence not established.",
+    "always_warranted_correct": 16,
+    "predicted_class_counts": {
+      "warranted": 18
+    },
+    "metrics": {
+      "per_class": {
+        "contradicted": {
+          "support": 2,
+          "predicted": 0,
+          "true_positive": 0,
+          "errors": 2,
+          "f1": 0.0
+        },
+        "insufficient": {
+          "support": 0,
+          "predicted": 0,
+          "true_positive": 0,
+          "errors": 0,
+          "f1": null
+        },
+        "overclaimed": {
+          "support": 0,
+          "predicted": 0,
+          "true_positive": 0,
+          "errors": 0,
+          "f1": null
+        },
+        "warranted": {
+          "support": 16,
+          "predicted": 18,
+          "true_positive": 16,
+          "errors": 0,
+          "f1": 0.9411764705882353
+        }
+      },
+      "macro_f1_present_classes": 0.47058823529411764,
+      "correct": 16,
+      "count": 18,
+      "accuracy": 0.8888888888888888,
+      "evidence_matches": 49,
+      "evidence_predicted": 60,
+      "evidence_reference": 81,
+      "evidence_micro_precision": 0.8166666666666667,
+      "evidence_micro_recall": 0.6049382716049383,
+      "confusion": {
+        "contradicted": {
+          "contradicted": 0,
+          "insufficient": 0,
+          "overclaimed": 0,
+          "warranted": 2
+        },
+        "insufficient": {
+          "contradicted": 0,
+          "insufficient": 0,
+          "overclaimed": 0,
+          "warranted": 0
+        },
+        "overclaimed": {
+          "contradicted": 0,
+          "insufficient": 0,
+          "overclaimed": 0,
+          "warranted": 0
+        },
+        "warranted": {
+          "contradicted": 0,
+          "insufficient": 0,
+          "overclaimed": 0,
+          "warranted": 16
+        }
+      },
+      "by_paper": {
+        "P08": {
+          "correct": 4,
+          "count": 6
+        },
+        "P12": {
+          "correct": 6,
+          "count": 6
+        },
+        "P24": {
+          "correct": 6,
+          "count": 6
+        }
+      },
+      "details": [
+        {
+          "instance_id": "P08_01",
+          "paper_id": "P08",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0153",
+            "b0424",
+            "b0427"
+          ],
+          "reference_eids": [
+            "b0424",
+            "b0427",
+            "b0444",
+            "b0445",
+            "b0446"
+          ],
+          "matching_eids": [
+            "b0424",
+            "b0427"
+          ],
+          "missing_eids": [
+            "b0444",
+            "b0445",
+            "b0446"
+          ],
+          "other_predicted_eids": [
+            "b0153"
+          ]
+        },
+        {
+          "instance_id": "P08_02",
+          "paper_id": "P08",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0427",
+            "b0440",
+            "b0442"
+          ],
+          "reference_eids": [
+            "b0153",
+            "b0427",
+            "b0440",
+            "b0442"
+          ],
+          "matching_eids": [
+            "b0427",
+            "b0440",
+            "b0442"
+          ],
+          "missing_eids": [
+            "b0153"
+          ],
+          "other_predicted_eids": []
+        },
+        {
+          "instance_id": "P08_03",
+          "paper_id": "P08",
+          "reference_verdict": "contradicted",
+          "verdict": "warranted",
+          "correct": false,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0425",
+            "b0436"
+          ],
+          "reference_eids": [
+            "b0425",
+            "b0432",
+            "b0434",
+            "b0436",
+            "b0439"
+          ],
+          "matching_eids": [
+            "b0425",
+            "b0436"
+          ],
+          "missing_eids": [
+            "b0432",
+            "b0434",
+            "b0439"
+          ],
+          "other_predicted_eids": []
+        },
+        {
+          "instance_id": "P08_04",
+          "paper_id": "P08",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0436"
+          ],
+          "reference_eids": [
+            "b0153",
+            "b0436",
+            "b0440",
+            "b0469"
+          ],
+          "matching_eids": [
+            "b0436"
+          ],
+          "missing_eids": [
+            "b0153",
+            "b0440",
+            "b0469"
+          ],
+          "other_predicted_eids": []
+        },
+        {
+          "instance_id": "P08_05",
+          "paper_id": "P08",
+          "reference_verdict": "contradicted",
+          "verdict": "warranted",
+          "correct": false,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0470"
+          ],
+          "reference_eids": [
+            "b0437",
+            "b0440",
+            "b0470"
+          ],
+          "matching_eids": [
+            "b0470"
+          ],
+          "missing_eids": [
+            "b0437",
+            "b0440"
+          ],
+          "other_predicted_eids": []
+        },
+        {
+          "instance_id": "P08_06",
+          "paper_id": "P08",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0471"
+          ],
+          "reference_eids": [
+            "b0154",
+            "b0385",
+            "b0441",
+            "b0442",
+            "b0471"
+          ],
+          "matching_eids": [
+            "b0471"
+          ],
+          "missing_eids": [
+            "b0154",
+            "b0385",
+            "b0441",
+            "b0442"
+          ],
+          "other_predicted_eids": []
+        },
+        {
+          "instance_id": "P24_01",
+          "paper_id": "P24",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0072",
+            "b0093",
+            "b0094"
+          ],
+          "reference_eids": [
+            "b0072",
+            "b0093",
+            "b0094"
+          ],
+          "matching_eids": [
+            "b0072",
+            "b0093",
+            "b0094"
+          ],
+          "missing_eids": [],
+          "other_predicted_eids": []
+        },
+        {
+          "instance_id": "P24_02",
+          "paper_id": "P24",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0072",
+            "b0073",
+            "b0088",
+            "b0089"
+          ],
+          "reference_eids": [
+            "b0088",
+            "b0089"
+          ],
+          "matching_eids": [
+            "b0088",
+            "b0089"
+          ],
+          "missing_eids": [],
+          "other_predicted_eids": [
+            "b0072",
+            "b0073"
+          ]
+        },
+        {
+          "instance_id": "P24_03",
+          "paper_id": "P24",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0074",
+            "b0088",
+            "b0089",
+            "b0091"
+          ],
+          "reference_eids": [
+            "b0074",
+            "b0088",
+            "b0089",
+            "b0091"
+          ],
+          "matching_eids": [
+            "b0074",
+            "b0088",
+            "b0089",
+            "b0091"
+          ],
+          "missing_eids": [],
+          "other_predicted_eids": []
+        },
+        {
+          "instance_id": "P24_04",
+          "paper_id": "P24",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0109"
+          ],
+          "reference_eids": [
+            "b0109",
+            "b0114",
+            "b0115",
+            "b0116",
+            "b0117",
+            "b0118",
+            "b0120",
+            "b0121",
+            "b0122",
+            "b0123",
+            "b0124"
+          ],
+          "matching_eids": [
+            "b0109"
+          ],
+          "missing_eids": [
+            "b0114",
+            "b0115",
+            "b0116",
+            "b0117",
+            "b0118",
+            "b0120",
+            "b0121",
+            "b0122",
+            "b0123",
+            "b0124"
+          ],
+          "other_predicted_eids": []
+        },
+        {
+          "instance_id": "P24_05",
+          "paper_id": "P24",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0111",
+            "b0119",
+            "b0124"
+          ],
+          "reference_eids": [
+            "b0111",
+            "b0119",
+            "b0124"
+          ],
+          "matching_eids": [
+            "b0111",
+            "b0119",
+            "b0124"
+          ],
+          "missing_eids": [],
+          "other_predicted_eids": []
+        },
+        {
+          "instance_id": "P24_06",
+          "paper_id": "P24",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0132",
+            "b0999",
+            "b1001",
+            "b1009"
+          ],
+          "reference_eids": [
+            "b0122",
+            "b0132",
+            "b0650",
+            "b0652"
+          ],
+          "matching_eids": [
+            "b0132"
+          ],
+          "missing_eids": [
+            "b0122",
+            "b0650",
+            "b0652"
+          ],
+          "other_predicted_eids": [
+            "b0999",
+            "b1001",
+            "b1009"
+          ]
+        },
+        {
+          "instance_id": "P12_01",
+          "paper_id": "P12",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0094",
+            "b0114",
+            "b0196",
+            "b0197",
+            "b0198",
+            "b0199",
+            "b0200",
+            "b0201",
+            "b0202"
+          ],
+          "reference_eids": [
+            "b0094",
+            "b0196",
+            "b0197",
+            "b0198",
+            "b0199",
+            "b0200",
+            "b0201",
+            "b0202"
+          ],
+          "matching_eids": [
+            "b0094",
+            "b0196",
+            "b0197",
+            "b0198",
+            "b0199",
+            "b0200",
+            "b0201",
+            "b0202"
+          ],
+          "missing_eids": [],
+          "other_predicted_eids": [
+            "b0114"
+          ]
+        },
+        {
+          "instance_id": "P12_02",
+          "paper_id": "P12",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0096",
+            "b0197",
+            "b0199"
+          ],
+          "reference_eids": [
+            "b0096",
+            "b0197",
+            "b0199"
+          ],
+          "matching_eids": [
+            "b0096",
+            "b0197",
+            "b0199"
+          ],
+          "missing_eids": [],
+          "other_predicted_eids": []
+        },
+        {
+          "instance_id": "P12_03",
+          "paper_id": "P12",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0112",
+            "b0116"
+          ],
+          "reference_eids": [
+            "b0112",
+            "b0203",
+            "b0204"
+          ],
+          "matching_eids": [
+            "b0112"
+          ],
+          "missing_eids": [
+            "b0203",
+            "b0204"
+          ],
+          "other_predicted_eids": [
+            "b0116"
+          ]
+        },
+        {
+          "instance_id": "P12_04",
+          "paper_id": "P12",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0112",
+            "b0116",
+            "b0203",
+            "b0205"
+          ],
+          "reference_eids": [
+            "b0112",
+            "b0203",
+            "b0205"
+          ],
+          "matching_eids": [
+            "b0112",
+            "b0203",
+            "b0205"
+          ],
+          "missing_eids": [],
+          "other_predicted_eids": [
+            "b0116"
+          ]
+        },
+        {
+          "instance_id": "P12_05",
+          "paper_id": "P12",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0131",
+            "b0206"
+          ],
+          "reference_eids": [
+            "b0132",
+            "b0206"
+          ],
+          "matching_eids": [
+            "b0206"
+          ],
+          "missing_eids": [
+            "b0132"
+          ],
+          "other_predicted_eids": [
+            "b0131"
+          ]
+        },
+        {
+          "instance_id": "P12_06",
+          "paper_id": "P12",
+          "reference_verdict": "warranted",
+          "verdict": "warranted",
+          "correct": true,
+          "confidence": 1.0,
+          "predicted_eids": [
+            "b0185",
+            "b0193",
+            "b0225",
+            "b0226",
+            "b0227",
+            "b0228",
+            "b0229",
+            "b0230",
+            "b0231",
+            "b0232"
+          ],
+          "reference_eids": [
+            "b0185",
+            "b0225",
+            "b0226",
+            "b0227",
+            "b0228",
+            "b0229",
+            "b0230",
+            "b0231",
+            "b0232"
+          ],
+          "matching_eids": [
+            "b0185",
+            "b0225",
+            "b0226",
+            "b0227",
+            "b0228",
+            "b0229",
+            "b0230",
+            "b0231",
+            "b0232"
+          ],
+          "missing_eids": [],
+          "other_predicted_eids": [
+            "b0193"
+          ]
+        }
+      ],
+      "logs": {
+        "retrieval_recall": {
+          "initial_hits": 60,
+          "final_context_hits": 64,
+          "reference": 81,
+          "initial": 0.7407407407407407,
+          "final_context": 0.7901234567901234
+        },
+        "self_check_summary": {
+          "count": 18,
+          "draft_correct": 16,
+          "final_correct": 16,
+          "wrong_to_correct": 0,
+          "correct_to_wrong": 0,
+          "changed_verdict": 1,
+          "draft_evidence_hits": 46,
+          "draft_evidence_count": 57,
+          "final_evidence_hits": 49,
+          "final_evidence_count": 60,
+          "reference_evidence_count": 81
+        },
+        "http_attempts": 65,
+        "successful_responses": 61,
+        "reported_usage": {
+          "prompt_tokens": 269994,
+          "completion_tokens": 8920,
+          "total_tokens": 278914
+        },
+        "responses_with_cost_field": 0,
+        "observed_models": {
+          "gemini-3.5-flash-lite": 61
+        },
+        "observed_providers": {
+          "Google AI Studio": 61
+        },
+        "failed_claim_attempts": [
+          {
+            "log": "logs/agent_raw/0008.json",
+            "instance_id": "P24_02",
+            "error": "Повторяющиеся или недоступные ID доказательств"
+          },
+          {
+            "log": "logs/agent_raw/0014.json",
+            "instance_id": "P12_02",
+            "error": "API HTTP 503: Error code: 503 - {'error': {'message': 'gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.', 'code': 'service_unavailable'}}. Retry-After: 30."
+          }
+        ],
+        "successful_logs": {
+          "P08_01": "logs/agent_raw/0001.json",
+          "P08_02": "logs/agent_raw/0002.json",
+          "P08_03": "logs/agent_raw/0003.json",
+          "P08_04": "logs/agent_raw/0004.json",
+          "P08_05": "logs/agent_raw/0005.json",
+          "P08_06": "logs/agent_raw/0006.json",
+          "P24_01": "logs/agent_raw/0007.json",
+          "P24_02": "logs/agent_raw/0008_attempt02.json",
+          "P24_03": "logs/agent_raw/0009.json",
+          "P24_04": "logs/agent_raw/0010.json",
+          "P24_05": "logs/agent_raw/0011.json",
+          "P24_06": "logs/agent_raw/0012.json",
+          "P12_01": "logs/agent_raw/0013.json",
+          "P12_02": "logs/agent_raw/0014_attempt02.json",
+          "P12_03": "logs/agent_raw/0015.json",
+          "P12_04": "logs/agent_raw/0016.json",
+          "P12_05": "logs/agent_raw/0017.json",
+          "P12_06": "logs/agent_raw/0018.json"
+        },
+        "self_check": [
+          {
+            "instance_id": "P08_01",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 3,
+            "draft_evidence_hits": 2,
+            "final_evidence_count": 3,
+            "final_evidence_hits": 2,
+            "reference_evidence_count": 5,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P08_02",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 3,
+            "draft_evidence_hits": 3,
+            "final_evidence_count": 3,
+            "final_evidence_hits": 3,
+            "reference_evidence_count": 4,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P08_03",
+            "draft": "insufficient",
+            "final": "warranted",
+            "draft_correct": false,
+            "final_correct": false,
+            "verdict_changed": true,
+            "draft_evidence_count": 1,
+            "draft_evidence_hits": 1,
+            "final_evidence_count": 2,
+            "final_evidence_hits": 2,
+            "reference_evidence_count": 5,
+            "evidence_added": [
+              "b0425"
+            ],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P08_04",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 1,
+            "draft_evidence_hits": 1,
+            "final_evidence_count": 1,
+            "final_evidence_hits": 1,
+            "reference_evidence_count": 4,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P08_05",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": false,
+            "final_correct": false,
+            "verdict_changed": false,
+            "draft_evidence_count": 1,
+            "draft_evidence_hits": 1,
+            "final_evidence_count": 1,
+            "final_evidence_hits": 1,
+            "reference_evidence_count": 3,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P08_06",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 1,
+            "draft_evidence_hits": 1,
+            "final_evidence_count": 1,
+            "final_evidence_hits": 1,
+            "reference_evidence_count": 5,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P24_01",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 3,
+            "draft_evidence_hits": 3,
+            "final_evidence_count": 3,
+            "final_evidence_hits": 3,
+            "reference_evidence_count": 3,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P24_02",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 4,
+            "draft_evidence_hits": 2,
+            "final_evidence_count": 4,
+            "final_evidence_hits": 2,
+            "reference_evidence_count": 2,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P24_03",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 4,
+            "draft_evidence_hits": 4,
+            "final_evidence_count": 4,
+            "final_evidence_hits": 4,
+            "reference_evidence_count": 4,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P24_04",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 1,
+            "draft_evidence_hits": 1,
+            "final_evidence_count": 1,
+            "final_evidence_hits": 1,
+            "reference_evidence_count": 11,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P24_05",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 3,
+            "draft_evidence_hits": 3,
+            "final_evidence_count": 3,
+            "final_evidence_hits": 3,
+            "reference_evidence_count": 3,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P24_06",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 4,
+            "draft_evidence_hits": 1,
+            "final_evidence_count": 4,
+            "final_evidence_hits": 1,
+            "reference_evidence_count": 4,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P12_01",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 9,
+            "draft_evidence_hits": 8,
+            "final_evidence_count": 9,
+            "final_evidence_hits": 8,
+            "reference_evidence_count": 8,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P12_02",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 3,
+            "draft_evidence_hits": 3,
+            "final_evidence_count": 3,
+            "final_evidence_hits": 3,
+            "reference_evidence_count": 3,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P12_03",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 2,
+            "draft_evidence_hits": 1,
+            "final_evidence_count": 2,
+            "final_evidence_hits": 1,
+            "reference_evidence_count": 3,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P12_04",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 4,
+            "draft_evidence_hits": 3,
+            "final_evidence_count": 4,
+            "final_evidence_hits": 3,
+            "reference_evidence_count": 3,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P12_05",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 2,
+            "draft_evidence_hits": 1,
+            "final_evidence_count": 2,
+            "final_evidence_hits": 1,
+            "reference_evidence_count": 2,
+            "evidence_added": [],
+            "evidence_removed": []
+          },
+          {
+            "instance_id": "P12_06",
+            "draft": "warranted",
+            "final": "warranted",
+            "draft_correct": true,
+            "final_correct": true,
+            "verdict_changed": false,
+            "draft_evidence_count": 8,
+            "draft_evidence_hits": 7,
+            "final_evidence_count": 10,
+            "final_evidence_hits": 9,
+            "reference_evidence_count": 9,
+            "evidence_added": [
+              "b0225",
+              "b0228"
+            ],
+            "evidence_removed": []
+          }
+        ]
+      }
+    }
+  }
+}

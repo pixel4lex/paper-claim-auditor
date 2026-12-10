@@ -1,0 +1,23 @@
+{
+  "method": "baseline",
+  "model": "gemini-3.5-flash-lite",
+  "base_url": "https://generativelanguage.googleapis.com",
+  "top_k": 12,
+  "max_chars": 60000,
+  "input_sha256": "82ad5583de02ff2a3487d26ebbd1d815ab1ade45556cac70c0a163734d06e6a5",
+  "articles": {
+    "data/papers/P08.json": "d0bca5041c92310423eeccb6bbcf6f6d9913de96ca98a5f149b38c2d4b984a34",
+    "data/papers/P24.json": "2705c8c4a91409c0ee75005dc478fbf9d617bfa66a90a025605b78795bf5b990",
+    "data/papers/P12.json": "17f8a254399ab9519a5c80aefc338ce7e4442806d8a4c381268125b6d51e86a8"
+  },
+  "code": {
+    "run.py": "fa78c49bd90476a8ed1681e04218aa2221e082278cc9d975bb34ad86ae4be222",
+    "src/agent.py": "fdabfc69ddccddeec9a2d795e8284387f53db1906e44f60130f304cc8c06b90a",
+    "src/baseline.py": "d6f5bdad7ca7f1a81bd5d51444995f577c2d560c8606028eea8c7abdc39621f3",
+    "src/llm.py": "64e404f017253e1ce5ed3db814320934d89362a086627fca6c8184c1dd339aa0",
+    "src/paper_loader.py": "b0d83efb1ed27b8800d087a6adab4251a6a567c8c35fe549f4e5abbcdc74084c",
+    "src/retrieval.py": "cb2ceb74b09dae526b698fccf245db770b147d940575790cc722b4fa921d693a",
+    "src/validation.py": "8a15ce98fac0c1f0f4e2401218a038f07172b2cc535d727dcd126f77c10d105d",
+    "src/verification.py": "40d543b5d66e085c6a9b91cae857d74b29a083311d4803cbfec368cce6d59f3a"
+  }
+}

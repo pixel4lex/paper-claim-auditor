@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "claim_input",
+  "type": "object",
+  "properties": {
+    "instance_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "paper_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "article_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "claim": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "claim_type": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "scope": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "text"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "claim_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_location": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "instance_id",
+    "paper_id",
+    "article_path",
+    "claim"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,20 @@
+{
+  "reviewer_kind": "participant",
+  "time_status": "participant_reported_actual",
+  "methods": {
+    "llm": {
+      "checked": 18,
+      "verdict_changes": 4,
+      "evidence_changes": 15,
+      "total_human_minutes": 105,
+      "mean_human_minutes": 5.833333333333333
+    },
+    "agent": {
+      "checked": 18,
+      "verdict_changes": 2,
+      "evidence_changes": 12,
+      "total_human_minutes": 105,
+      "mean_human_minutes": 5.833333333333333
+    }
+  }
+}

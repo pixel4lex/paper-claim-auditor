@@ -1,0 +1,3 @@
+# Python 3.10+; versions used to verify the Google Interactions adapter.
+google-genai==3.9.0
+jsonschema>=4.21,<5

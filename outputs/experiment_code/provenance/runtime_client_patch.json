@@ -1,0 +1,237 @@
+{
+  "created_at_utc": "2026-12-10T19:47:39.412479+00:00",
+  "reason": "Add official google-genai Interactions API for gemini-3.5-flash-lite; preserve native response and normalize output_text/usage for existing scoring.",
+  "original_freeze_sha256": "3b7077705734d302e82aad1539a36d5654fe41009a7f24ffe35c930cc6798bef",
+  "changes": {
+    "src/llm.py": {
+      "before": "5a3568f267cf9d2d3751f50e5ad7b0d033b3d71bae519cf96b80476dc66489c6",
+      "after": "64e404f017253e1ce5ed3db814320934d89362a086627fca6c8184c1dd339aa0"
+    }
+  },
+  "request_parameters": {
+    "generation_config": {
+      "temperature": 0,
+      "max_output_tokens": 8192
+    },
+    "response_format": {
+      "type": "text",
+      "mime_type": "application/json"
+    },
+    "store": false,
+    "stream": false
+  },
+  "retry_policy": "At most retries+1 total HTTP/model JSON attempts per ask; prompts and payload remain identical; all attempts logged.",
+  "scope": "API client only. run.py, retrieval, claim verification prompts, self-check, data and gold labels unchanged.",
+  "prior_run_archives": [
+    "outputs/archive/groq_1010_20261210T194409Z",
+    "outputs/archive/openrouter_before_groq_20261210T193758Z",
+    "outputs/archive/reasoning_off_rejected_20261210T190606Z",
+    "outputs/archive/reasoning_on_20261210T190131Z"
+  ],
+  "scientific_note": "Provider/model changed by user request after operational quota exhaustion; all old model outputs archived, new Groq series restarts with uniform settings. No claim labels or scientific algorithm changes.",
+  "documentation": "https://console.groq.com/docs/reasoning",
+  "reasoning_policy": "Groq GPT-OSS supports low/medium/high, not none. Hidden reasoning text is not disabled internal reasoning.",
+  "previous_policy": {
+    "created_at_utc": "2026-12-10T19:47:39.412479+00:00",
+    "reason": "Fix SDK base URL: SDK resources already prepend /openai/v1, use https://api.groq.com as SDK origin.",
+    "original_freeze_sha256": "3b7077705734d302e82aad1539a36d5654fe41009a7f24ffe35c930cc6798bef",
+    "changes": {
+      "src/llm.py": {
+        "before": "5a3568f267cf9d2d3751f50e5ad7b0d033b3d71bae519cf96b80476dc66489c6",
+        "after": "4d27eabf89800cbe68c340c9b2cdf41cb091bb4516cf52e111343b6aae64f9ea"
+      }
+    },
+    "request_parameters": {
+      "reasoning_effort": "low",
+      "include_reasoning": false,
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 4096
+    },
+    "retry_policy": "At most retries+1 total HTTP/model JSON attempts per ask; prompts and payload remain identical; all attempts logged.",
+    "scope": "API client only. run.py, retrieval, claim verification prompts, self-check, data and gold labels unchanged.",
+    "prior_run_archives": [
+      "outputs/archive/groq_1010_20261210T194409Z",
+      "outputs/archive/openrouter_before_groq_20261210T193758Z",
+      "outputs/archive/reasoning_off_rejected_20261210T190606Z",
+      "outputs/archive/reasoning_on_20261210T190131Z"
+    ],
+    "scientific_note": "Provider/model changed by user request after operational quota exhaustion; all old model outputs archived, new Groq series restarts with uniform settings. No claim labels or scientific algorithm changes.",
+    "documentation": "https://console.groq.com/docs/reasoning",
+    "reasoning_policy": "Groq GPT-OSS supports low/medium/high, not none. Hidden reasoning text is not disabled internal reasoning.",
+    "previous_policy": {
+      "created_at_utc": "2026-12-10T19:47:39.412479+00:00",
+      "reason": "User requested official Groq SDK instead of manual urllib HTTP. Groq chat and models preflight now use SDK; model parameters are unchanged.",
+      "original_freeze_sha256": "3b7077705734d302e82aad1539a36d5654fe41009a7f24ffe35c930cc6798bef",
+      "changes": {
+        "src/llm.py": {
+          "before": "5a3568f267cf9d2d3751f50e5ad7b0d033b3d71bae519cf96b80476dc66489c6",
+          "after": "99eb3a21db8a25fb8ff1d0ce9e832f79db4701cd7e67b42a4078c91c6f740f37"
+        }
+      },
+      "request_parameters": {
+        "reasoning_effort": "low",
+        "include_reasoning": false,
+        "response_format": {
+          "type": "json_object"
+        },
+        "max_completion_tokens": 4096
+      },
+      "retry_policy": "At most retries+1 total HTTP/model JSON attempts per ask; prompts and payload remain identical; all attempts logged.",
+      "scope": "API client only. run.py, retrieval, claim verification prompts, self-check, data and gold labels unchanged.",
+      "prior_run_archives": [
+        "outputs/archive/groq_1010_20261210T194409Z",
+        "outputs/archive/openrouter_before_groq_20261210T193758Z",
+        "outputs/archive/reasoning_off_rejected_20261210T190606Z",
+        "outputs/archive/reasoning_on_20261210T190131Z"
+      ],
+      "scientific_note": "Provider/model changed by user request after operational quota exhaustion; all old model outputs archived, new Groq series restarts with uniform settings. No claim labels or scientific algorithm changes.",
+      "documentation": "https://console.groq.com/docs/reasoning",
+      "reasoning_policy": "Groq GPT-OSS supports low/medium/high, not none. Hidden reasoning text is not disabled internal reasoning.",
+      "previous_policy": {
+        "created_at_utc": "2026-12-10T19:44:09.953555+00:00",
+        "reason": "Groq returned HTTP 403 Cloudflare 1010 with default urllib client. Add truthful application User-Agent and JSON Accept headers; preserve diagnostic request ID.",
+        "original_freeze_sha256": "3b7077705734d302e82aad1539a36d5654fe41009a7f24ffe35c930cc6798bef",
+        "changes": {
+          "src/llm.py": {
+            "before": "5a3568f267cf9d2d3751f50e5ad7b0d033b3d71bae519cf96b80476dc66489c6",
+            "after": "339fe63801882e79346f386374c1f10b3932a2619e68c280dbac06b925f91f9d"
+          }
+        },
+        "request_parameters": {
+          "reasoning_effort": "low",
+          "include_reasoning": false,
+          "response_format": {
+            "type": "json_object"
+          },
+          "max_completion_tokens": 4096
+        },
+        "retry_policy": "At most retries+1 total HTTP/model JSON attempts per ask; prompts and payload remain identical; all attempts logged.",
+        "scope": "API client only. run.py, retrieval, claim verification prompts, self-check, data and gold labels unchanged.",
+        "prior_run_archives": [
+          "outputs/archive/groq_1010_20261210T194409Z",
+          "outputs/archive/openrouter_before_groq_20261210T193758Z",
+          "outputs/archive/reasoning_off_rejected_20261210T190606Z",
+          "outputs/archive/reasoning_on_20261210T190131Z"
+        ],
+        "scientific_note": "Provider/model changed by user request after operational quota exhaustion; all old model outputs archived, new Groq series restarts with uniform settings. No claim labels or scientific algorithm changes.",
+        "documentation": "https://console.groq.com/docs/reasoning",
+        "reasoning_policy": "Groq GPT-OSS supports low/medium/high, not none. Hidden reasoning text is not disabled internal reasoning.",
+        "previous_policy": {
+          "created_at_utc": "2026-12-10T19:39:26.070290+00:00",
+          "reason": "User requested Groq/openai/gpt-oss-20b. Use supported low reasoning and exclude reasoning text; full reasoning disable is unsupported.",
+          "original_freeze_sha256": "3b7077705734d302e82aad1539a36d5654fe41009a7f24ffe35c930cc6798bef",
+          "changes": {
+            "src/llm.py": {
+              "before": "5a3568f267cf9d2d3751f50e5ad7b0d033b3d71bae519cf96b80476dc66489c6",
+              "after": "33c9984885612bb85d18877dc0b27f97df2e861fb956edf0ef087b71add71f6b"
+            }
+          },
+          "request_parameters": {
+            "reasoning_effort": "low",
+            "include_reasoning": false,
+            "response_format": {
+              "type": "json_object"
+            },
+            "max_completion_tokens": 4096
+          },
+          "retry_policy": "At most retries+1 total HTTP/model JSON attempts per ask; prompts and payload remain identical; all attempts logged.",
+          "scope": "API client only. run.py, retrieval, claim verification prompts, self-check, data and gold labels unchanged.",
+          "prior_run_archives": [
+            "outputs/archive/openrouter_before_groq_20261210T193758Z",
+            "outputs/archive/reasoning_off_rejected_20261210T190606Z",
+            "outputs/archive/reasoning_on_20261210T190131Z"
+          ],
+          "scientific_note": "Provider/model changed by user request after operational quota exhaustion; all old model outputs archived, new Groq series restarts with uniform settings. No claim labels or scientific algorithm changes.",
+          "documentation": "https://console.groq.com/docs/reasoning",
+          "reasoning_policy": "Groq GPT-OSS supports low/medium/high, not none. Hidden reasoning text is not disabled internal reasoning.",
+          "previous_policy": {
+            "created_at_utc": "2026-12-10T19:06:49.926367+00:00",
+            "reason": "Endpoint rejected disabling mandatory reasoning with HTTP 400; user requested restoring reasoning. Keep provider defaults, JSON output and bounded JSON retries.",
+            "original_freeze_sha256": "3b7077705734d302e82aad1539a36d5654fe41009a7f24ffe35c930cc6798bef",
+            "changes": {
+              "src/llm.py": {
+                "before": "5a3568f267cf9d2d3751f50e5ad7b0d033b3d71bae519cf96b80476dc66489c6",
+                "after": "16748aa7618c5be9b67de38874edd32ef9aad4f5045938f758aab1eeb1626471"
+              }
+            },
+            "request_parameters": {
+              "response_format": {
+                "type": "json_object"
+              }
+            },
+            "retry_policy": "At most retries+1 total HTTP/model JSON attempts per ask; prompts and payload remain identical; all attempts logged.",
+            "scope": "API client only. run.py, retrieval, claim verification prompts, self-check, data and gold labels unchanged.",
+            "prior_run_archives": [
+              "outputs/archive/reasoning_off_rejected_20261210T190606Z",
+              "outputs/archive/reasoning_on_20261210T190131Z"
+            ],
+            "scientific_note": "The reasoning-off attempt produced no successful responses and is archived with its HTTP 400 log. New runs use provider-default mandatory reasoning and JSON mode. Original pre-P12 freeze is preserved; only the documented API client differs.",
+            "documentation": "https://openrouter.ai/docs/guides/best-practices/reasoning-tokens",
+            "reasoning_policy": "Provider default; no reasoning override sent. Mandatory reasoning tokens are accepted and logged.",
+            "previous_policy": {
+              "created_at_utc": "2026-12-10T19:02:26.316248+00:00",
+              "reason": "User requested disabling reasoning after P08_03 response was truncated at 8192 completion tokens (8031 reasoning tokens).",
+              "original_freeze_sha256": "3b7077705734d302e82aad1539a36d5654fe41009a7f24ffe35c930cc6798bef",
+              "changes": {
+                "src/llm.py": {
+                  "before": "5a3568f267cf9d2d3751f50e5ad7b0d033b3d71bae519cf96b80476dc66489c6",
+                  "after": "72706113c6d6784b1462e6d8437203b9ec1bfbb9385c896e2ca20da7a1b35bac"
+                }
+              },
+              "request_parameters": {
+                "reasoning": {
+                  "effort": "none"
+                },
+                "response_format": {
+                  "type": "json_object"
+                }
+              },
+              "retry_policy": "At most retries+1 total HTTP/model JSON attempts per ask; prompts and payload remain identical; all attempts logged.",
+              "scope": "API client only. run.py, retrieval, claim verification prompts, self-check, data and gold labels unchanged.",
+              "prior_run_archives": [
+                "outputs/archive/reasoning_on_20261210T190131Z"
+              ],
+              "scientific_note": "Transport policy changed after development claims P08_01-P08_03; old partial series is archived and new series starts uniformly with reasoning disabled. Original pre-P12 freeze is preserved; do not describe the complete runtime as unchanged.",
+              "documentation": "https://openrouter.ai/docs/guides/best-practices/reasoning-tokens"
+            }
+          }
+        },
+        "http_headers": {
+          "User-Agent": "scientific-claim-audit/1.0",
+          "Accept": "application/json"
+        }
+      },
+      "http_headers": {
+        "User-Agent": "scientific-claim-audit/1.0",
+        "Accept": "application/json"
+      },
+      "transport": {
+        "provider": "Groq",
+        "library": "groq",
+        "stream": false,
+        "sdk_max_retries": 0,
+        "retry_owner": "LLM.ask",
+        "response_serialization": "to_dict"
+      }
+    },
+    "http_headers": {
+      "User-Agent": "scientific-claim-audit/1.0",
+      "Accept": "application/json"
+    },
+    "transport": {
+      "provider": "Groq",
+      "library": "groq",
+      "stream": false,
+      "sdk_max_retries": 0,
+      "retry_owner": "LLM.ask",
+      "response_serialization": "to_dict"
+    }
+  },
+  "http_headers": {
+    "User-Agent": "scientific-claim-audit/1.0",
+    "Accept": "application/json"
+  },
+  "transport": "google-genai Interactions API, store=False, stream=False"
+}

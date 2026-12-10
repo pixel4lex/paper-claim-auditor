@@ -1,0 +1,18 @@
+{
+  "status": "candidate program frozen before inspecting P12; do not tune on P12",
+  "code": {
+    "run.py": "fa78c49bd90476a8ed1681e04218aa2221e082278cc9d975bb34ad86ae4be222",
+    "src/agent.py": "fdabfc69ddccddeec9a2d795e8284387f53db1906e44f60130f304cc8c06b90a",
+    "src/baseline.py": "d6f5bdad7ca7f1a81bd5d51444995f577c2d560c8606028eea8c7abdc39621f3",
+    "src/llm.py": "5a3568f267cf9d2d3751f50e5ad7b0d033b3d71bae519cf96b80476dc66489c6",
+    "src/paper_loader.py": "b0d83efb1ed27b8800d087a6adab4251a6a567c8c35fe549f4e5abbcdc74084c",
+    "src/retrieval.py": "cb2ceb74b09dae526b698fccf245db770b147d940575790cc722b4fa921d693a",
+    "src/validation.py": "8a15ce98fac0c1f0f4e2401218a038f07172b2cc535d727dcd126f77c10d105d",
+    "src/verification.py": "40d543b5d66e085c6a9b91cae857d74b29a083311d4803cbfec368cce6d59f3a"
+  },
+  "top_k": 12,
+  "max_chars": 60000,
+  "model": "liquid/lfm-3-1.7b:free",
+  "provider": "OpenRouter",
+  "base_url": "https://openrouter.ai/api/v1"
+}

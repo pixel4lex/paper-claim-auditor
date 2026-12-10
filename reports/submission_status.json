@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "counts": {
+    "inputs": 18,
+    "team_members": 3,
+    "data/submission/llm_raw.jsonl": 18,
+    "data/submission/agent_raw.jsonl": 18,
+    "data/submission/manual.jsonl": 18,
+    "data/submission/llm_corrected.jsonl": 18,
+    "data/submission/agent_corrected.jsonl": 18,
+    "data/submission/reviews.jsonl": 18,
+    "data/submission/final_annotations.jsonl": 18,
+    "data/robustness/predictions.jsonl": 16,
+    "data/robustness/original_predictions.jsonl": 8,
+    "data/submission/inputs.jsonl": 18,
+    "data/submission/paper_sources.jsonl": 3,
+    "data/robustness/inputs.jsonl": 16,
+    "data/robustness/manifest.jsonl": 16
+  },
+  "errors": []
+}
